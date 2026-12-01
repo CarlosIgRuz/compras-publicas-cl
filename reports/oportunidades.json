@@ -1,8 +1,8 @@
 {
- "generado": "2026-11-29T18:27-03:00",
+ "generado": "2026-12-01T01:12-03:00",
  "ventana": {
   "dias": 28,
-  "hasta": "2026-11-27"
+  "hasta": "2026-11-29"
  },
  "rubros": [
   {
@@ -10,7 +10,7 @@
    "publicadas": 83,
    "probabilidad_media": 0.3352,
    "pct_alto": 0.5301,
-   "tasa_desierta_historica": 0.3275,
+   "tasa_desierta_historica": 0.3292,
    "oferentes_mediana": 2.0
   },
   {
@@ -18,7 +18,7 @@
    "publicadas": 118,
    "probabilidad_media": 0.3307,
    "pct_alto": 0.5085,
-   "tasa_desierta_historica": 0.3235,
+   "tasa_desierta_historica": 0.3214,
    "oferentes_mediana": 2.0
   },
   {
@@ -26,7 +26,7 @@
    "publicadas": 32,
    "probabilidad_media": 0.3064,
    "pct_alto": 0.4688,
-   "tasa_desierta_historica": 0.3343,
+   "tasa_desierta_historica": 0.3353,
    "oferentes_mediana": 2.0
   },
   {
@@ -34,7 +34,7 @@
    "publicadas": 322,
    "probabilidad_media": 0.2783,
    "pct_alto": 0.1988,
-   "tasa_desierta_historica": 0.2807,
+   "tasa_desierta_historica": 0.2796,
    "oferentes_mediana": 2.0
   },
   {
@@ -50,7 +50,7 @@
    "publicadas": 195,
    "probabilidad_media": 0.2656,
    "pct_alto": 0.1538,
-   "tasa_desierta_historica": 0.268,
+   "tasa_desierta_historica": 0.2669,
    "oferentes_mediana": 3.0
   },
   {
@@ -58,7 +58,7 @@
    "publicadas": 181,
    "probabilidad_media": 0.2644,
    "pct_alto": 0.2541,
-   "tasa_desierta_historica": 0.2704,
+   "tasa_desierta_historica": 0.2705,
    "oferentes_mediana": 3.0
   },
   {
@@ -66,7 +66,7 @@
    "publicadas": 190,
    "probabilidad_media": 0.2597,
    "pct_alto": 0.2105,
-   "tasa_desierta_historica": 0.2207,
+   "tasa_desierta_historica": 0.2209,
    "oferentes_mediana": 2.0
   },
   {
@@ -74,7 +74,7 @@
    "publicadas": 40,
    "probabilidad_media": 0.2574,
    "pct_alto": 0.15,
-   "tasa_desierta_historica": 0.29,
+   "tasa_desierta_historica": 0.2906,
    "oferentes_mediana": 3.0
   },
   {
@@ -82,7 +82,7 @@
    "publicadas": 161,
    "probabilidad_media": 0.2519,
    "pct_alto": 0.0932,
-   "tasa_desierta_historica": 0.2577,
+   "tasa_desierta_historica": 0.2573,
    "oferentes_mediana": 2.0
   }
  ],
@@ -96,16 +96,6 @@
    "nivel": "alto",
    "cierre": "2026-12-02 15:00",
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=761391-173-L126"
-  },
-  {
-   "codigo": "3494-36-CO26",
-   "nombre": "SERVICIO DE TURISMO CON FINES PEDAGÓGICOS VEGA REDONDA.-",
-   "organismo": "I MUNICIPALIDAD DE VILCUN",
-   "rubro": "Servicios básicos y de información pública",
-   "probabilidad": 0.6064,
-   "nivel": "alto",
-   "cierre": "2026-11-30 15:00",
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3494-36-CO26"
   },
   {
    "codigo": "1660-174-L126",
@@ -158,16 +148,6 @@
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=730736-42-CO26"
   },
   {
-   "codigo": "3885-69-LE26",
-   "nombre": "“ADQUISICION DE EQUIPOS E INTRUMENTO TOPOGRAFICOS Y ACCESORIOS”",
-   "organismo": "I MUNICIPALIDAD DE PICA",
-   "rubro": "Artículos eléctricos y de iluminación",
-   "probabilidad": 0.5625,
-   "nivel": "alto",
-   "cierre": "2026-11-30 15:15",
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3885-69-LE26"
-  },
-  {
    "codigo": "2146-88-L126",
    "nombre": "MEJORAMIENTO PROYECTO MEL HOSP. DE ANDACOLLO",
    "organismo": "SERVICIO DE SALUD COQUIMBO HOSPITAL DE ANDACOLLO",
@@ -188,16 +168,6 @@
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5293-37-CO26"
   },
   {
-   "codigo": "748-12-L126",
-   "nombre": "SERVICIO DE PLAN DE DATOS PARA ENCUESTA ENE",
-   "organismo": "INSTITUTO NACIONAL DE ESTADISTICAS",
-   "rubro": "Servicios básicos y de información pública",
-   "probabilidad": 0.5557,
-   "nivel": "alto",
-   "cierre": "2026-11-30 15:00",
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=748-12-L126"
-  },
-  {
    "codigo": "2658-373-L126",
    "nombre": "Alternador Bosch original",
    "organismo": "I MUNICIPALIDAD DE ANCUD",
@@ -206,6 +176,36 @@
    "nivel": "alto",
    "cierre": "2026-12-03 15:01",
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2658-373-L126"
+  },
+  {
+   "codigo": "5584-2-CO26",
+   "nombre": "Provisión Instalación de Equipos de Climatización",
+   "organismo": "UNIVERSIDAD DE CHILE",
+   "rubro": "Servicios de producción y fabricación industrial",
+   "probabilidad": 0.5511,
+   "nivel": "alto",
+   "cierre": "2026-12-09 19:00",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5584-2-CO26"
+  },
+  {
+   "codigo": "1514-151-E226",
+   "nombre": "Mantenimiento preventivo y correctivo camioneta",
+   "organismo": "SERVICIO DE SALUD CHILOE",
+   "rubro": "Servicios de transporte, almacenaje y correo",
+   "probabilidad": 0.5333,
+   "nivel": "alto",
+   "cierre": "2026-12-04 10:30",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1514-151-E226"
+  },
+  {
+   "codigo": "1081988-8-L126",
+   "nombre": "Servicio de Catering para actividad tarde para jubilados de Bienestar. Hospital de Tocopilla",
+   "organismo": "SERVICIO DE SALUD ANTOFAGASTA HOSPITAL M",
+   "rubro": "Servicios de Viajes, alimentación, alojamiento y entretenimiento",
+   "probabilidad": 0.5328,
+   "nivel": "alto",
+   "cierre": "2026-12-01 19:00",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1081988-8-L126"
   }
  ],
  "fuente": "Dirección ChileCompra"
