@@ -1,11 +1,11 @@
 # Monitoreo del modelo de licitaciones desiertas
 
-Generado: 2026-12-01T04:12:46 · Modelo: 2026-10-24 (38 días)
+Generado: 2026-12-02T11:59:02 · Modelo: 2026-10-24 (39 días)
 
 **No es necesario reentrenar.**
 
 ## 1. ¿Cambiaron los datos?
-Licitaciones publicadas en los últimos 28 días (2026-11-01 → 2026-11-29, n = 9495) frente a la cohorte de entrenamiento (n = 31123). PSI: < 0.1 estable, 0.1–0.25 vigilar, > 0.25 alerta.
+Licitaciones publicadas en los últimos 28 días (2026-11-01 → 2026-11-29, n = 9495) frente a la cohorte de entrenamiento (n = 31492). PSI: < 0.1 estable, 0.1–0.25 vigilar, > 0.25 alerta.
 
 | Variable | PSI | Estado |
 |---|---|---|
@@ -25,12 +25,12 @@ Licitaciones publicadas en los últimos 28 días (2026-11-01 → 2026-11-29, n =
 Probabilidad media predicha en la ventana: **21.0%** (tasa base del entrenamiento: 20.5%). Nivel alto: 10.1% de las licitaciones (esperado ≈ 10%).
 
 ## 3. ¿Sigue acertando?
-18928 predicciones guardadas; 6960 ya resueltas. Solo las publicadas hace ≥ 120 días son una evaluación definitiva (las que se resuelven antes están sesgadas hacia desiertas).
+18928 predicciones guardadas; 6966 ya resueltas. Solo las publicadas hace ≥ 120 días son una evaluación definitiva (las que se resuelven antes están sesgadas hacia desiertas).
 
 | Evaluación | n | Probabilidad media predicha | Tasa observada | ROC-AUC |
 |---|---|---|---|---|
 | Definitiva (≥ 120 días) | 0 | – | – | – |
-| Provisional (sesgada) | 6960 | 22.4% | 24.9% | 0.632 |
+| Provisional (sesgada) | 6966 | 22.4% | 24.8% | 0.632 |
 
 ## Reglas de reentrenamiento
 Reentrenar si ocurre cualquiera de estas condiciones: alguna variable con PSI > 0.25; con ≥ 300 evaluaciones definitivas, diferencia entre lo predicho y lo observado > 5%; con ≥ 500 definitivas, ROC-AUC < 0.589 (el baseline tipo × rubro); o un modelo de más de 90 días.

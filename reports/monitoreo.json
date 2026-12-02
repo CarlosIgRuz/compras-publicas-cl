@@ -1,28 +1,28 @@
 {
-  "generado": "2026-12-01T04:12:46",
+  "generado": "2026-12-02T11:59:02",
   "modelo": {
     "version": "2026-10-24",
-    "edad_dias": 38,
+    "edad_dias": 39,
     "tasa_base": 0.20494053064958828
   },
-  "referencia_n": 31123,
+  "referencia_n": 31492,
   "ventana": {
     "n": 9495,
     "desde": "2026-11-01",
     "hasta": "2026-11-29"
   },
   "drift": {
-    "n_items": 0.0039,
+    "n_items": 0.0038,
     "n_rubros": 0.0,
-    "log_monto": 0.0064,
-    "hora_publicacion": 0.0068,
+    "log_monto": 0.0065,
+    "hora_publicacion": 0.0066,
     "tipo": 0.004,
     "rubro_principal": 0.0355,
     "region": 0.0045,
     "moneda": 0.0003,
     "convocatoria": 0.0,
     "dia_semana_publicacion": 0.0069,
-    "monto_desconocido": 0.0017
+    "monto_desconocido": 0.0018
   },
   "prediccion_media": 0.20992928909952607,
   "niveles": {
@@ -32,16 +32,16 @@
   },
   "desempeno": {
     "predicciones": 18928,
-    "resueltas": 6960,
+    "resueltas": 6966,
     "definitivas": {
       "n": 0
     },
     "provisionales": {
-      "n": 6960,
-      "tasa_observada": 0.2486,
+      "n": 6966,
+      "tasa_observada": 0.2483,
       "probabilidad_media": 0.2238,
-      "roc_auc": 0.6316,
-      "pr_auc": 0.3768
+      "roc_auc": 0.6318,
+      "pr_auc": 0.3767
     }
   },
   "recomendacion": {

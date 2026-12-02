@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T01:12-03:00",
+ "generado": "2026-12-02T08:59-03:00",
  "ventana": {
   "dias": 28,
   "hasta": "2026-11-29"
@@ -198,14 +198,14 @@
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1514-151-E226"
   },
   {
-   "codigo": "1081988-8-L126",
-   "nombre": "Servicio de Catering para actividad tarde para jubilados de Bienestar. Hospital de Tocopilla",
-   "organismo": "SERVICIO DE SALUD ANTOFAGASTA HOSPITAL M",
-   "rubro": "Servicios de Viajes, alimentación, alojamiento y entretenimiento",
-   "probabilidad": 0.5328,
+   "codigo": "2146-86-L126",
+   "nombre": "SERVICIO DE ATENCIONES OFTALMOLOGICAS POR TECNOLOGO MEDICO",
+   "organismo": "SERVICIO DE SALUD COQUIMBO HOSPITAL DE ANDACOLLO",
+   "rubro": "Salud, servicios sanitarios y alimentación",
+   "probabilidad": 0.5318,
    "nivel": "alto",
-   "cierre": "2026-12-01 19:00",
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1081988-8-L126"
+   "cierre": "2026-12-03 15:29",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2146-86-L126"
   }
  ],
  "fuente": "Dirección ChileCompra"
