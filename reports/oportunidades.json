@@ -1,101 +1,111 @@
 {
- "generado": "2026-12-02T08:59-03:00",
+ "generado": "2026-12-03T13:05-03:00",
  "ventana": {
   "dias": 28,
-  "hasta": "2026-11-29"
+  "hasta": "2026-12-01"
  },
  "rubros": [
   {
    "rubro": "Servicios de cuidado personal y domésticos",
-   "publicadas": 83,
-   "probabilidad_media": 0.3352,
-   "pct_alto": 0.5301,
+   "publicadas": 79,
+   "probabilidad_media": 0.3347,
+   "pct_alto": 0.5316,
    "tasa_desierta_historica": 0.3292,
    "oferentes_mediana": 2.0
   },
   {
    "rubro": "Servicios básicos y de información pública",
-   "publicadas": 118,
-   "probabilidad_media": 0.3307,
-   "pct_alto": 0.5085,
+   "publicadas": 110,
+   "probabilidad_media": 0.3292,
+   "pct_alto": 0.4909,
    "tasa_desierta_historica": 0.3214,
    "oferentes_mediana": 2.0
   },
   {
    "rubro": "Combustibles, lubricantes y anticorrosivos",
-   "publicadas": 32,
-   "probabilidad_media": 0.3064,
-   "pct_alto": 0.4688,
+   "publicadas": 30,
+   "probabilidad_media": 0.3054,
+   "pct_alto": 0.4333,
    "tasa_desierta_historica": 0.3353,
    "oferentes_mediana": 2.0
   },
   {
    "rubro": "Servicios de transporte, almacenaje y correo",
-   "publicadas": 322,
-   "probabilidad_media": 0.2783,
-   "pct_alto": 0.1988,
+   "publicadas": 307,
+   "probabilidad_media": 0.2771,
+   "pct_alto": 0.1954,
    "tasa_desierta_historica": 0.2796,
    "oferentes_mediana": 2.0
   },
   {
    "rubro": "Equipamiento para manejo y estiba de materiales",
-   "publicadas": 73,
-   "probabilidad_media": 0.2735,
-   "pct_alto": 0.3562,
+   "publicadas": 64,
+   "probabilidad_media": 0.276,
+   "pct_alto": 0.375,
    "tasa_desierta_historica": 0.2304,
    "oferentes_mediana": 3.5
   },
   {
-   "rubro": "Vehículos y equipamiento en general",
-   "publicadas": 195,
-   "probabilidad_media": 0.2656,
-   "pct_alto": 0.1538,
-   "tasa_desierta_historica": 0.2669,
-   "oferentes_mediana": 3.0
-  },
-  {
    "rubro": "Equipos y suministros de defensa, orden público, protección y seguridad",
-   "publicadas": 181,
-   "probabilidad_media": 0.2644,
-   "pct_alto": 0.2541,
+   "publicadas": 171,
+   "probabilidad_media": 0.2633,
+   "pct_alto": 0.2398,
    "tasa_desierta_historica": 0.2705,
    "oferentes_mediana": 3.0
   },
   {
+   "rubro": "Vehículos y equipamiento en general",
+   "publicadas": 189,
+   "probabilidad_media": 0.2621,
+   "pct_alto": 0.1429,
+   "tasa_desierta_historica": 0.2669,
+   "oferentes_mediana": 3.0
+  },
+  {
    "rubro": "Servicios de Viajes, alimentación, alojamiento y entretenimiento",
-   "publicadas": 190,
-   "probabilidad_media": 0.2597,
-   "pct_alto": 0.2105,
+   "publicadas": 176,
+   "probabilidad_media": 0.2578,
+   "pct_alto": 0.2045,
    "tasa_desierta_historica": 0.2209,
    "oferentes_mediana": 2.0
   },
   {
    "rubro": "Maquinaria para minería y perforación",
-   "publicadas": 40,
-   "probabilidad_media": 0.2574,
-   "pct_alto": 0.15,
+   "publicadas": 37,
+   "probabilidad_media": 0.2551,
+   "pct_alto": 0.1622,
    "tasa_desierta_historica": 0.2906,
    "oferentes_mediana": 3.0
   },
   {
    "rubro": "Servicios basados en ingeniería, ciencias sociales y tecnología de la información",
-   "publicadas": 161,
-   "probabilidad_media": 0.2519,
-   "pct_alto": 0.0932,
+   "publicadas": 154,
+   "probabilidad_media": 0.2533,
+   "pct_alto": 0.0909,
    "tasa_desierta_historica": 0.2573,
    "oferentes_mediana": 2.0
   }
  ],
  "abiertas": [
   {
-   "codigo": "761391-173-L126",
-   "nombre": "DE/72/GUB/CURSO AUXILIAR DE FARMACIA PARA 02 FUNCIONARIOS",
+   "codigo": "761391-177-L126",
+   "nombre": "DE/73/GUB/CURSO TRANSPORTE DE SUSTANCIAS PELIGROSAS",
    "organismo": "FUERZA AEREA DE CHILE COMANDO LOGISTICO",
    "rubro": "Educación, formación, entrenamiento y capacitación",
-   "probabilidad": 0.6491,
+   "probabilidad": 0.6511,
    "nivel": "alto",
-   "cierre": "2026-12-02 15:00",
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=761391-173-L126"
+   "cierre": "2026-12-10 15:00",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=761391-177-L126"
+  },
+  {
+   "codigo": "3890-272-E226",
+   "nombre": "ADQ. DE KITS PARA CAPACITACIONES DEL PROGRAMA MJH.",
+   "organismo": "I MUNICIPALIDAD DE FREIRE",
+   "rubro": "Resinas, cauchos, espumas y elastómeros",
+   "probabilidad": 0.6239,
+   "nivel": "alto",
+   "cierre": "2026-12-09 15:10",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3890-272-E226"
   },
   {
    "codigo": "1660-174-L126",
@@ -108,14 +118,24 @@
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1660-174-L126"
   },
   {
-   "codigo": "2405-173-CO26",
-   "nombre": "SERVICIO DE RECAMBIO DE 60 CÁMARAS DE SEGURIDAD",
-   "organismo": "I MUNICIPALIDAD DE IQUIQUE",
+   "codigo": "1810-9-L126",
+   "nombre": "SERVICIO DE MANTENCION DE EXTINTORES PARA LA DIRECCION REGIONAL LOS LAGOS DEL INE",
+   "organismo": "INSTITUTO NACIONAL DE ESTADISTICAS",
    "rubro": "Equipos y suministros de defensa, orden público, protección y seguridad",
-   "probabilidad": 0.5753,
+   "probabilidad": 0.5918,
    "nivel": "alto",
-   "cierre": "2026-12-03 10:00",
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2405-173-CO26"
+   "cierre": "2026-12-09 15:00",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1810-9-L126"
+  },
+  {
+   "codigo": "761391-176-L126",
+   "nombre": "DE/74/CURSO DE OPERACIÓN PARA MÁQUINAS RAYOS X",
+   "organismo": "FUERZA AEREA DE CHILE COMANDO LOGISTICO",
+   "rubro": "Educación, formación, entrenamiento y capacitación",
+   "probabilidad": 0.5904,
+   "nivel": "alto",
+   "cierre": "2026-12-10 15:00",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=761391-176-L126"
   },
   {
    "codigo": "3890-270-E226",
@@ -126,6 +146,16 @@
    "nivel": "alto",
    "cierre": "2026-12-04 15:00",
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3890-270-E226"
+  },
+  {
+   "codigo": "3890-274-E226",
+   "nombre": "ADQ. INSUMOS PARA TALLER TEÑIDOS EN LANA PDTI A.A.",
+   "organismo": "I MUNICIPALIDAD DE FREIRE",
+   "rubro": "Productos derivados de minerales, plantas y animales",
+   "probabilidad": 0.5674,
+   "nivel": "alto",
+   "cierre": "2026-12-11 15:10",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3890-274-E226"
   },
   {
    "codigo": "2859-50-CO26",
@@ -168,44 +198,14 @@
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5293-37-CO26"
   },
   {
-   "codigo": "2658-373-L126",
-   "nombre": "Alternador Bosch original",
-   "organismo": "I MUNICIPALIDAD DE ANCUD",
-   "rubro": "Maquinaria para generación y distribución de energía",
-   "probabilidad": 0.5543,
+   "codigo": "3890-273-E226",
+   "nombre": "ADQ. DE JUEGOS DIDACTICOS PROGRAMA 4 A 7.",
+   "organismo": "I MUNICIPALIDAD DE FREIRE",
+   "rubro": "Instrumentos musicales, juegos, juguetes, artesanías y materiales educativos",
+   "probabilidad": 0.5547,
    "nivel": "alto",
-   "cierre": "2026-12-03 15:01",
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2658-373-L126"
-  },
-  {
-   "codigo": "5584-2-CO26",
-   "nombre": "Provisión Instalación de Equipos de Climatización",
-   "organismo": "UNIVERSIDAD DE CHILE",
-   "rubro": "Servicios de producción y fabricación industrial",
-   "probabilidad": 0.5511,
-   "nivel": "alto",
-   "cierre": "2026-12-09 19:00",
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5584-2-CO26"
-  },
-  {
-   "codigo": "1514-151-E226",
-   "nombre": "Mantenimiento preventivo y correctivo camioneta",
-   "organismo": "SERVICIO DE SALUD CHILOE",
-   "rubro": "Servicios de transporte, almacenaje y correo",
-   "probabilidad": 0.5333,
-   "nivel": "alto",
-   "cierre": "2026-12-04 10:30",
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1514-151-E226"
-  },
-  {
-   "codigo": "2146-86-L126",
-   "nombre": "SERVICIO DE ATENCIONES OFTALMOLOGICAS POR TECNOLOGO MEDICO",
-   "organismo": "SERVICIO DE SALUD COQUIMBO HOSPITAL DE ANDACOLLO",
-   "rubro": "Salud, servicios sanitarios y alimentación",
-   "probabilidad": 0.5318,
-   "nivel": "alto",
-   "cierre": "2026-12-03 15:29",
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2146-86-L126"
+   "cierre": "2026-12-10 18:00",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3890-273-E226"
   }
  ],
  "fuente": "Dirección ChileCompra"
