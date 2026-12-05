@@ -1,87 +1,87 @@
 {
- "generado": "2026-12-04T18:38-03:00",
+ "generado": "2026-12-05T18:29-03:00",
  "ventana": {
   "dias": 28,
-  "hasta": "2026-12-02"
+  "hasta": "2026-12-03"
  },
  "rubros": [
   {
    "rubro": "Servicios de cuidado personal y domésticos",
-   "publicadas": 84,
-   "probabilidad_media": 0.336,
-   "pct_alto": 0.5595,
+   "publicadas": 88,
+   "probabilidad_media": 0.3341,
+   "pct_alto": 0.5341,
    "tasa_desierta_historica": 0.327,
    "oferentes_mediana": 2.0
   },
   {
    "rubro": "Servicios básicos y de información pública",
-   "publicadas": 109,
-   "probabilidad_media": 0.329,
-   "pct_alto": 0.5046,
+   "publicadas": 106,
+   "probabilidad_media": 0.3277,
+   "pct_alto": 0.5094,
    "tasa_desierta_historica": 0.3201,
    "oferentes_mediana": 2.0
   },
   {
    "rubro": "Combustibles, lubricantes y anticorrosivos",
    "publicadas": 31,
-   "probabilidad_media": 0.3014,
+   "probabilidad_media": 0.3046,
    "pct_alto": 0.4194,
    "tasa_desierta_historica": 0.3353,
    "oferentes_mediana": 2.0
   },
   {
    "rubro": "Servicios de transporte, almacenaje y correo",
-   "publicadas": 310,
-   "probabilidad_media": 0.2803,
-   "pct_alto": 0.1935,
+   "publicadas": 301,
+   "probabilidad_media": 0.2806,
+   "pct_alto": 0.1927,
    "tasa_desierta_historica": 0.2799,
    "oferentes_mediana": 2.0
   },
   {
    "rubro": "Equipamiento para manejo y estiba de materiales",
-   "publicadas": 64,
-   "probabilidad_media": 0.2718,
-   "pct_alto": 0.3594,
+   "publicadas": 68,
+   "probabilidad_media": 0.2701,
+   "pct_alto": 0.3382,
    "tasa_desierta_historica": 0.229,
    "oferentes_mediana": 3.0
   },
   {
    "rubro": "Equipos y suministros de defensa, orden público, protección y seguridad",
-   "publicadas": 175,
-   "probabilidad_media": 0.2646,
-   "pct_alto": 0.24,
+   "publicadas": 174,
+   "probabilidad_media": 0.2651,
+   "pct_alto": 0.2414,
    "tasa_desierta_historica": 0.2705,
    "oferentes_mediana": 3.0
   },
   {
    "rubro": "Vehículos y equipamiento en general",
-   "publicadas": 193,
-   "probabilidad_media": 0.263,
-   "pct_alto": 0.1451,
+   "publicadas": 188,
+   "probabilidad_media": 0.265,
+   "pct_alto": 0.1489,
    "tasa_desierta_historica": 0.267,
    "oferentes_mediana": 3.0
   },
   {
-   "rubro": "Servicios de Viajes, alimentación, alojamiento y entretenimiento",
-   "publicadas": 173,
-   "probabilidad_media": 0.2575,
-   "pct_alto": 0.2023,
-   "tasa_desierta_historica": 0.2217,
-   "oferentes_mediana": 2.0
-  },
-  {
    "rubro": "Maquinaria para minería y perforación",
-   "publicadas": 34,
-   "probabilidad_media": 0.2562,
-   "pct_alto": 0.2059,
+   "publicadas": 33,
+   "probabilidad_media": 0.259,
+   "pct_alto": 0.2424,
    "tasa_desierta_historica": 0.2881,
    "oferentes_mediana": 3.0
   },
   {
+   "rubro": "Servicios de Viajes, alimentación, alojamiento y entretenimiento",
+   "publicadas": 168,
+   "probabilidad_media": 0.2585,
+   "pct_alto": 0.2083,
+   "tasa_desierta_historica": 0.2217,
+   "oferentes_mediana": 2.0
+  },
+  {
    "rubro": "Servicios basados en ingeniería, ciencias sociales y tecnología de la información",
-   "publicadas": 152,
+   "publicadas": 150,
    "probabilidad_media": 0.2528,
-   "pct_alto": 0.0855,
+   "pct_alto": 0.0933,
    "tasa_desierta_historica": 0.2569,
    "oferentes_mediana": 2.0
   }
@@ -136,6 +136,16 @@
    "nivel": "alto",
    "cierre": "2026-12-10 15:00",
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=761391-176-L126"
+  },
+  {
+   "codigo": "761391-180-L126",
+   "nombre": "DE/65/GUB/CURSO GASFITERÍA, CALEFONT IONIZADO Y PREPARACIÓN DE EXAMEN SEC CLASE 3",
+   "organismo": "FUERZA AEREA DE CHILE COMANDO LOGISTICO",
+   "rubro": "Educación, formación, entrenamiento y capacitación",
+   "probabilidad": 0.5894,
+   "nivel": "alto",
+   "cierre": "2026-12-14 15:00",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=761391-180-L126"
   },
   {
    "codigo": "3890-274-E226",
@@ -196,16 +206,6 @@
    "nivel": "alto",
    "cierre": "2026-12-14 15:30",
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3838-108-CO26"
-  },
-  {
-   "codigo": "3890-276-E226",
-   "nombre": "CONTRATACION SERV. TRANSPORTE PROGRAMA SEGURIDAD Y OPORTUNIDADES",
-   "organismo": "I MUNICIPALIDAD DE FREIRE",
-   "rubro": "Servicios de transporte, almacenaje y correo",
-   "probabilidad": 0.5439,
-   "nivel": "alto",
-   "cierre": "2026-12-10 15:00",
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3890-276-E226"
   }
  ],
  "fuente": "Dirección ChileCompra"
