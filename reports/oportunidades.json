@@ -1,8 +1,8 @@
 {
- "generado": "2026-12-06T18:29-03:00",
+ "generado": "2026-12-08T00:10-03:00",
  "ventana": {
   "dias": 28,
-  "hasta": "2026-12-04"
+  "hasta": "2026-12-05"
  },
  "rubros": [
   {
@@ -10,7 +10,7 @@
    "publicadas": 87,
    "probabilidad_media": 0.333,
    "pct_alto": 0.4943,
-   "tasa_desierta_historica": 0.3265,
+   "tasa_desierta_historica": 0.3248,
    "oferentes_mediana": 2.0
   },
   {
@@ -18,7 +18,7 @@
    "publicadas": 104,
    "probabilidad_media": 0.3286,
    "pct_alto": 0.5288,
-   "tasa_desierta_historica": 0.3168,
+   "tasa_desierta_historica": 0.3182,
    "oferentes_mediana": 2.0
   },
   {
@@ -26,39 +26,31 @@
    "publicadas": 36,
    "probabilidad_media": 0.2983,
    "pct_alto": 0.3889,
-   "tasa_desierta_historica": 0.3333,
+   "tasa_desierta_historica": 0.3314,
    "oferentes_mediana": 2.0
   },
   {
    "rubro": "Servicios de transporte, almacenaje y correo",
    "publicadas": 309,
-   "probabilidad_media": 0.2773,
+   "probabilidad_media": 0.277,
    "pct_alto": 0.1845,
-   "tasa_desierta_historica": 0.2784,
+   "tasa_desierta_historica": 0.2787,
    "oferentes_mediana": 2.0
   },
   {
    "rubro": "Equipos y suministros de defensa, orden público, protección y seguridad",
-   "publicadas": 176,
-   "probabilidad_media": 0.2675,
-   "pct_alto": 0.2557,
-   "tasa_desierta_historica": 0.2714,
-   "oferentes_mediana": 3.0
-  },
-  {
-   "rubro": "Vehículos y equipamiento en general",
-   "publicadas": 184,
-   "probabilidad_media": 0.2645,
-   "pct_alto": 0.1467,
-   "tasa_desierta_historica": 0.268,
+   "publicadas": 175,
+   "probabilidad_media": 0.2684,
+   "pct_alto": 0.2571,
+   "tasa_desierta_historica": 0.2737,
    "oferentes_mediana": 3.0
   },
   {
    "rubro": "Servicios de Viajes, alimentación, alojamiento y entretenimiento",
-   "publicadas": 162,
-   "probabilidad_media": 0.2645,
-   "pct_alto": 0.2284,
-   "tasa_desierta_historica": 0.2194,
+   "publicadas": 161,
+   "probabilidad_media": 0.2653,
+   "pct_alto": 0.2298,
+   "tasa_desierta_historica": 0.2188,
    "oferentes_mediana": 2.0
   },
   {
@@ -66,23 +58,31 @@
    "publicadas": 66,
    "probabilidad_media": 0.2644,
    "pct_alto": 0.3333,
-   "tasa_desierta_historica": 0.2273,
-   "oferentes_mediana": 3.5
+   "tasa_desierta_historica": 0.227,
+   "oferentes_mediana": 4.0
+  },
+  {
+   "rubro": "Vehículos y equipamiento en general",
+   "publicadas": 186,
+   "probabilidad_media": 0.2638,
+   "pct_alto": 0.1452,
+   "tasa_desierta_historica": 0.2685,
+   "oferentes_mediana": 3.0
   },
   {
    "rubro": "Maquinaria para minería y perforación",
    "publicadas": 35,
    "probabilidad_media": 0.2586,
    "pct_alto": 0.2286,
-   "tasa_desierta_historica": 0.2881,
+   "tasa_desierta_historica": 0.2875,
    "oferentes_mediana": 3.0
   },
   {
    "rubro": "Servicios basados en ingeniería, ciencias sociales y tecnología de la información",
    "publicadas": 161,
-   "probabilidad_media": 0.2514,
+   "probabilidad_media": 0.2512,
    "pct_alto": 0.0932,
-   "tasa_desierta_historica": 0.2562,
+   "tasa_desierta_historica": 0.2561,
    "oferentes_mediana": 2.0
   }
  ],
@@ -168,16 +168,6 @@
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3890-273-E226"
   },
   {
-   "codigo": "2658-378-L126",
-   "nombre": "SERVICIO DE REEMPLAZO E INSTALACION DE BOMBA DE TRANSFERENCIA Y OTROS",
-   "organismo": "I MUNICIPALIDAD DE ANCUD",
-   "rubro": "Servicios de transporte, almacenaje y correo",
-   "probabilidad": 0.553,
-   "nivel": "alto",
-   "cierre": "2026-12-07 19:04",
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2658-378-L126"
-  },
-  {
    "codigo": "5584-2-CO26",
    "nombre": "Provisión Instalación de Equipos de Climatización",
    "organismo": "UNIVERSIDAD DE CHILE",
@@ -206,6 +196,16 @@
    "nivel": "alto",
    "cierre": "2026-12-14 15:00",
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5550-3-E226"
+  },
+  {
+   "codigo": "3838-108-CO26",
+   "nombre": "CONVENIO DE SUMINISTRO: ADQUISICIÓN DE MEDICAMENTOS E INSUMOS MEDICOS PARA BENEFICIAR A FAMILIAS VULNERABLES DE LA COMUNA DE SANTA CRUZ",
+   "organismo": "I MUNICIPALIDAD DE SANTA CRUZ",
+   "rubro": "Servicios de producción y fabricación industrial",
+   "probabilidad": 0.5447,
+   "nivel": "alto",
+   "cierre": "2026-12-14 15:30",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3838-108-CO26"
   }
  ],
  "fuente": "Dirección ChileCompra"
