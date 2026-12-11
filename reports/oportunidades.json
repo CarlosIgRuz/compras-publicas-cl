@@ -1,102 +1,92 @@
 {
- "generado": "2026-12-10T01:34-03:00",
+ "generado": "2026-12-11T03:48-03:00",
  "ventana": {
   "dias": 28,
-  "hasta": "2026-12-08"
+  "hasta": "2026-12-09"
  },
  "rubros": [
   {
-   "rubro": "Servicios básicos y de información pública",
-   "publicadas": 97,
-   "probabilidad_media": 0.3362,
-   "pct_alto": 0.5567,
-   "tasa_desierta_historica": 0.3182,
+   "rubro": "Servicios de cuidado personal y domésticos",
+   "publicadas": 82,
+   "probabilidad_media": 0.3368,
+   "pct_alto": 0.5122,
+   "tasa_desierta_historica": 0.3232,
    "oferentes_mediana": 2.0
   },
   {
-   "rubro": "Servicios de cuidado personal y domésticos",
-   "publicadas": 82,
-   "probabilidad_media": 0.3325,
-   "pct_alto": 0.4878,
-   "tasa_desierta_historica": 0.3248,
+   "rubro": "Servicios básicos y de información pública",
+   "publicadas": 95,
+   "probabilidad_media": 0.3337,
+   "pct_alto": 0.5368,
+   "tasa_desierta_historica": 0.3158,
    "oferentes_mediana": 2.0
   },
   {
    "rubro": "Combustibles, lubricantes y anticorrosivos",
    "publicadas": 32,
-   "probabilidad_media": 0.2952,
-   "pct_alto": 0.3438,
-   "tasa_desierta_historica": 0.3314,
+   "probabilidad_media": 0.2913,
+   "pct_alto": 0.375,
+   "tasa_desierta_historica": 0.3333,
    "oferentes_mediana": 2.0
   },
   {
    "rubro": "Servicios de transporte, almacenaje y correo",
-   "publicadas": 286,
+   "publicadas": 284,
    "probabilidad_media": 0.2768,
-   "pct_alto": 0.1783,
-   "tasa_desierta_historica": 0.2787,
+   "pct_alto": 0.169,
+   "tasa_desierta_historica": 0.2794,
    "oferentes_mediana": 2.0
   },
   {
    "rubro": "Equipos y suministros de defensa, orden público, protección y seguridad",
-   "publicadas": 171,
-   "probabilidad_media": 0.2687,
-   "pct_alto": 0.2515,
-   "tasa_desierta_historica": 0.2737,
+   "publicadas": 172,
+   "probabilidad_media": 0.2705,
+   "pct_alto": 0.2616,
+   "tasa_desierta_historica": 0.2727,
    "oferentes_mediana": 3.0
   },
   {
-   "rubro": "Servicios de Viajes, alimentación, alojamiento y entretenimiento",
-   "publicadas": 154,
-   "probabilidad_media": 0.2685,
-   "pct_alto": 0.2468,
-   "tasa_desierta_historica": 0.2188,
-   "oferentes_mediana": 2.0
-  },
-  {
    "rubro": "Vehículos y equipamiento en general",
-   "publicadas": 177,
-   "probabilidad_media": 0.2669,
-   "pct_alto": 0.1469,
-   "tasa_desierta_historica": 0.2685,
+   "publicadas": 172,
+   "probabilidad_media": 0.2681,
+   "pct_alto": 0.1512,
+   "tasa_desierta_historica": 0.2674,
    "oferentes_mediana": 3.0
   },
   {
    "rubro": "Equipamiento para manejo y estiba de materiales",
    "publicadas": 63,
-   "probabilidad_media": 0.2665,
+   "probabilidad_media": 0.2647,
    "pct_alto": 0.3333,
-   "tasa_desierta_historica": 0.227,
+   "tasa_desierta_historica": 0.2276,
    "oferentes_mediana": 4.0
   },
   {
    "rubro": "Maquinaria para minería y perforación",
-   "publicadas": 35,
-   "probabilidad_media": 0.2587,
-   "pct_alto": 0.2,
-   "tasa_desierta_historica": 0.2875,
+   "publicadas": 36,
+   "probabilidad_media": 0.2596,
+   "pct_alto": 0.1944,
+   "tasa_desierta_historica": 0.2828,
    "oferentes_mediana": 3.0
+  },
+  {
+   "rubro": "Servicios de Viajes, alimentación, alojamiento y entretenimiento",
+   "publicadas": 143,
+   "probabilidad_media": 0.2591,
+   "pct_alto": 0.1958,
+   "tasa_desierta_historica": 0.2186,
+   "oferentes_mediana": 2.0
   },
   {
    "rubro": "Servicios basados en ingeniería, ciencias sociales y tecnología de la información",
    "publicadas": 151,
-   "probabilidad_media": 0.2537,
-   "pct_alto": 0.0993,
-   "tasa_desierta_historica": 0.2561,
+   "probabilidad_media": 0.2507,
+   "pct_alto": 0.0927,
+   "tasa_desierta_historica": 0.2566,
    "oferentes_mediana": 2.0
   }
  ],
  "abiertas": [
-  {
-   "codigo": "761391-177-L126",
-   "nombre": "DE/73/GUB/CURSO TRANSPORTE DE SUSTANCIAS PELIGROSAS",
-   "organismo": "FUERZA AEREA DE CHILE COMANDO LOGISTICO",
-   "rubro": "Educación, formación, entrenamiento y capacitación",
-   "probabilidad": 0.6511,
-   "nivel": "alto",
-   "cierre": "2026-12-10 15:00",
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=761391-177-L126"
-  },
   {
    "codigo": "2770-182-CO26",
    "nombre": "SUMINISTRO DE COMBUSTIBLE PARA  MAQUINARIA Y GRUPOS ELECTRÓGENOS DE  LA I. MUNICIPALIDAD DE MAIPÚ",
@@ -118,14 +108,14 @@
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=761391-179-L126"
   },
   {
-   "codigo": "761391-176-L126",
-   "nombre": "DE/74/CURSO DE OPERACIÓN PARA MÁQUINAS RAYOS X",
-   "organismo": "FUERZA AEREA DE CHILE COMANDO LOGISTICO",
-   "rubro": "Educación, formación, entrenamiento y capacitación",
-   "probabilidad": 0.5904,
+   "codigo": "2432-50-CO26",
+   "nombre": "Adquisición de vestuario para personal de la DAO",
+   "organismo": "I MUNICIPALIDAD ESTACION CENTRAL",
+   "rubro": "Servicios de cuidado personal y domésticos",
+   "probabilidad": 0.6079,
    "nivel": "alto",
-   "cierre": "2026-12-10 15:00",
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=761391-176-L126"
+   "cierre": "2026-12-18 16:23",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2432-50-CO26"
   },
   {
    "codigo": "761391-180-L126",
@@ -148,14 +138,14 @@
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3890-274-E226"
   },
   {
-   "codigo": "3890-273-E226",
-   "nombre": "ADQ. DE JUEGOS DIDACTICOS PROGRAMA 4 A 7.",
-   "organismo": "I MUNICIPALIDAD DE FREIRE",
-   "rubro": "Instrumentos musicales, juegos, juguetes, artesanías y materiales educativos",
-   "probabilidad": 0.5547,
+   "codigo": "1057404-117-L126",
+   "nombre": "CALZADO PARA PERSONAL AUXILIAR DEL HOSPITAL DE ARAUCO",
+   "organismo": "SERVICIO DE SALUD ARAUCO HOSPITAL DE ARAUCO",
+   "rubro": "Equipos y suministros de defensa, orden público, protección y seguridad",
+   "probabilidad": 0.5507,
    "nivel": "alto",
-   "cierre": "2026-12-10 18:00",
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3890-273-E226"
+   "cierre": "2026-12-16 15:00",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1057404-117-L126"
   },
   {
    "codigo": "5550-3-E226",
@@ -178,16 +168,6 @@
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3838-108-CO26"
   },
   {
-   "codigo": "3890-276-E226",
-   "nombre": "CONTRATACION SERV. TRANSPORTE PROGRAMA SEGURIDAD Y OPORTUNIDADES",
-   "organismo": "I MUNICIPALIDAD DE FREIRE",
-   "rubro": "Servicios de transporte, almacenaje y correo",
-   "probabilidad": 0.5439,
-   "nivel": "alto",
-   "cierre": "2026-12-10 15:00",
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3890-276-E226"
-  },
-  {
    "codigo": "2920-48-CO26",
    "nombre": "Adquisición de repuestos generadores eléctricos",
    "organismo": "I MUNICIPALIDAD DE JUAN FERNANDEZ",
@@ -206,6 +186,26 @@
    "nivel": "alto",
    "cierre": "2026-12-15 15:00",
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2655-16-E226"
+  },
+  {
+   "codigo": "5178-22-B226",
+   "nombre": "ALMACENAJE ADM Y DIGITALIZACION DE ARCHIVOS",
+   "organismo": "UNIVERSIDAD DE CHILE",
+   "rubro": "Servicios de transporte, almacenaje y correo",
+   "probabilidad": 0.5402,
+   "nivel": "alto",
+   "cierre": "2026-12-22 19:59",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5178-22-B226"
+  },
+  {
+   "codigo": "2674-61-CO26",
+   "nombre": "CONTROL TOPOGRÁFICO RELLENO SANITARIO POPETA",
+   "organismo": "ILUSTRE MUNICIPALIDAD DE MELIPILLA",
+   "rubro": "Servicios basados en ingeniería, ciencias sociales y tecnología de la información",
+   "probabilidad": 0.5331,
+   "nivel": "alto",
+   "cierre": "2026-12-14 15:00",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2674-61-CO26"
   }
  ],
  "fuente": "Dirección ChileCompra"
