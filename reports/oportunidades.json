@@ -1,89 +1,89 @@
 {
- "generado": "2026-12-12T03:46-03:00",
+ "generado": "2026-12-13T02:23-03:00",
  "ventana": {
   "dias": 28,
-  "hasta": "2026-12-10"
+  "hasta": "2026-12-11"
  },
  "rubros": [
   {
    "rubro": "Servicios básicos y de información pública",
-   "publicadas": 86,
-   "probabilidad_media": 0.3346,
-   "pct_alto": 0.5349,
-   "tasa_desierta_historica": 0.3158,
+   "publicadas": 88,
+   "probabilidad_media": 0.3392,
+   "pct_alto": 0.5568,
+   "tasa_desierta_historica": 0.3159,
    "oferentes_mediana": 2.0
   },
   {
    "rubro": "Servicios de cuidado personal y domésticos",
    "publicadas": 80,
-   "probabilidad_media": 0.3341,
+   "probabilidad_media": 0.334,
    "pct_alto": 0.5,
-   "tasa_desierta_historica": 0.3232,
-   "oferentes_mediana": 2.0
-  },
-  {
-   "rubro": "Combustibles, lubricantes y anticorrosivos",
-   "publicadas": 31,
-   "probabilidad_media": 0.2869,
-   "pct_alto": 0.3226,
-   "tasa_desierta_historica": 0.3333,
+   "tasa_desierta_historica": 0.3238,
    "oferentes_mediana": 2.0
   },
   {
    "rubro": "Servicios de transporte, almacenaje y correo",
-   "publicadas": 289,
-   "probabilidad_media": 0.2795,
-   "pct_alto": 0.1696,
-   "tasa_desierta_historica": 0.2794,
+   "publicadas": 300,
+   "probabilidad_media": 0.2784,
+   "pct_alto": 0.1767,
+   "tasa_desierta_historica": 0.2803,
    "oferentes_mediana": 2.0
   },
   {
    "rubro": "Equipos y suministros de defensa, orden público, protección y seguridad",
-   "publicadas": 171,
-   "probabilidad_media": 0.2724,
-   "pct_alto": 0.2573,
-   "tasa_desierta_historica": 0.2727,
-   "oferentes_mediana": 3.0
-  },
-  {
-   "rubro": "Equipamiento para manejo y estiba de materiales",
-   "publicadas": 63,
-   "probabilidad_media": 0.2693,
-   "pct_alto": 0.3651,
-   "tasa_desierta_historica": 0.2276,
-   "oferentes_mediana": 4.0
-  },
-  {
-   "rubro": "Vehículos y equipamiento en general",
-   "publicadas": 169,
-   "probabilidad_media": 0.2671,
-   "pct_alto": 0.1479,
-   "tasa_desierta_historica": 0.2674,
+   "publicadas": 174,
+   "probabilidad_media": 0.2725,
+   "pct_alto": 0.2644,
+   "tasa_desierta_historica": 0.2719,
    "oferentes_mediana": 3.0
   },
   {
    "rubro": "Maquinaria para minería y perforación",
-   "publicadas": 36,
-   "probabilidad_media": 0.2661,
-   "pct_alto": 0.2222,
-   "tasa_desierta_historica": 0.2828,
+   "publicadas": 38,
+   "probabilidad_media": 0.2701,
+   "pct_alto": 0.2368,
+   "tasa_desierta_historica": 0.2886,
    "oferentes_mediana": 3.0
   },
   {
+   "rubro": "Vehículos y equipamiento en general",
+   "publicadas": 162,
+   "probabilidad_media": 0.2689,
+   "pct_alto": 0.142,
+   "tasa_desierta_historica": 0.2681,
+   "oferentes_mediana": 3.0
+  },
+  {
+   "rubro": "Equipamiento para manejo y estiba de materiales",
+   "publicadas": 59,
+   "probabilidad_media": 0.2632,
+   "pct_alto": 0.339,
+   "tasa_desierta_historica": 0.2258,
+   "oferentes_mediana": 4.0
+  },
+  {
    "rubro": "Servicios de Viajes, alimentación, alojamiento y entretenimiento",
-   "publicadas": 137,
-   "probabilidad_media": 0.2596,
-   "pct_alto": 0.1898,
-   "tasa_desierta_historica": 0.2186,
+   "publicadas": 131,
+   "probabilidad_media": 0.2562,
+   "pct_alto": 0.1679,
+   "tasa_desierta_historica": 0.2199,
    "oferentes_mediana": 2.0
   },
   {
    "rubro": "Servicios basados en ingeniería, ciencias sociales y tecnología de la información",
    "publicadas": 154,
-   "probabilidad_media": 0.2522,
+   "probabilidad_media": 0.2525,
    "pct_alto": 0.0974,
-   "tasa_desierta_historica": 0.2566,
+   "tasa_desierta_historica": 0.2578,
    "oferentes_mediana": 2.0
+  },
+  {
+   "rubro": "Maquinaria para generación y distribución de energía",
+   "publicadas": 74,
+   "probabilidad_media": 0.2464,
+   "pct_alto": 0.1486,
+   "tasa_desierta_historica": 0.2592,
+   "oferentes_mediana": 4.0
   }
  ],
  "abiertas": [
@@ -106,6 +106,16 @@
    "nivel": "alto",
    "cierre": "2026-12-18 16:23",
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2432-50-CO26"
+  },
+  {
+   "codigo": "623-14-CO26",
+   "nombre": "Servicio de telefonía móvil",
+   "organismo": "SUBSECRETARIA DEL INTERIOR",
+   "rubro": "Servicios básicos y de información pública",
+   "probabilidad": 0.5965,
+   "nivel": "alto",
+   "cierre": "2026-12-21 17:00",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=623-14-CO26"
   },
   {
    "codigo": "761391-180-L126",
@@ -188,24 +198,14 @@
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5178-22-B226"
   },
   {
-   "codigo": "2674-61-CO26",
-   "nombre": "CONTROL TOPOGRÁFICO RELLENO SANITARIO POPETA",
-   "organismo": "ILUSTRE MUNICIPALIDAD DE MELIPILLA",
-   "rubro": "Servicios basados en ingeniería, ciencias sociales y tecnología de la información",
-   "probabilidad": 0.5331,
+   "codigo": "5067-208-L126",
+   "nombre": "PS 95400 CC 35 - Servicio de mantención de lavavajilla industrial",
+   "organismo": "UNIVERSIDAD DE SANTIAGO DE CHILE",
+   "rubro": "Servicios de producción y fabricación industrial",
+   "probabilidad": 0.5357,
    "nivel": "alto",
-   "cierre": "2026-12-14 15:00",
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2674-61-CO26"
-  },
-  {
-   "codigo": "4631-31-CO26",
-   "nombre": "PROGRAMA HABITABILIDAD 2025 CONSTRUCTIVIDAD L32-26",
-   "organismo": "I MUNICIPALIDAD DE COPIAPO",
-   "rubro": "Servicios profesionales, administrativos y consultorías de gestión empresarial",
-   "probabilidad": 0.5323,
-   "nivel": "alto",
-   "cierre": "2026-12-23 15:00",
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4631-31-CO26"
+   "cierre": "2026-12-18 15:00",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5067-208-L126"
   }
  ],
  "fuente": "Dirección ChileCompra"
