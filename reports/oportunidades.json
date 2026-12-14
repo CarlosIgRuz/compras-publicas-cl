@@ -1,8 +1,8 @@
 {
- "generado": "2026-12-13T02:23-03:00",
+ "generado": "2026-12-14T01:35-03:00",
  "ventana": {
   "dias": 28,
-  "hasta": "2026-12-11"
+  "hasta": "2026-12-12"
  },
  "rubros": [
   {
@@ -10,7 +10,7 @@
    "publicadas": 88,
    "probabilidad_media": 0.3392,
    "pct_alto": 0.5568,
-   "tasa_desierta_historica": 0.3159,
+   "tasa_desierta_historica": 0.319,
    "oferentes_mediana": 2.0
   },
   {
@@ -18,7 +18,7 @@
    "publicadas": 80,
    "probabilidad_media": 0.334,
    "pct_alto": 0.5,
-   "tasa_desierta_historica": 0.3238,
+   "tasa_desierta_historica": 0.3228,
    "oferentes_mediana": 2.0
   },
   {
@@ -26,7 +26,7 @@
    "publicadas": 300,
    "probabilidad_media": 0.2784,
    "pct_alto": 0.1767,
-   "tasa_desierta_historica": 0.2803,
+   "tasa_desierta_historica": 0.2812,
    "oferentes_mediana": 2.0
   },
   {
@@ -34,7 +34,7 @@
    "publicadas": 174,
    "probabilidad_media": 0.2725,
    "pct_alto": 0.2644,
-   "tasa_desierta_historica": 0.2719,
+   "tasa_desierta_historica": 0.2713,
    "oferentes_mediana": 3.0
   },
   {
@@ -50,7 +50,7 @@
    "publicadas": 162,
    "probabilidad_media": 0.2689,
    "pct_alto": 0.142,
-   "tasa_desierta_historica": 0.2681,
+   "tasa_desierta_historica": 0.2698,
    "oferentes_mediana": 3.0
   },
   {
@@ -58,7 +58,7 @@
    "publicadas": 59,
    "probabilidad_media": 0.2632,
    "pct_alto": 0.339,
-   "tasa_desierta_historica": 0.2258,
+   "tasa_desierta_historica": 0.2255,
    "oferentes_mediana": 4.0
   },
   {
@@ -66,7 +66,7 @@
    "publicadas": 131,
    "probabilidad_media": 0.2562,
    "pct_alto": 0.1679,
-   "tasa_desierta_historica": 0.2199,
+   "tasa_desierta_historica": 0.2191,
    "oferentes_mediana": 2.0
   },
   {
@@ -74,7 +74,7 @@
    "publicadas": 154,
    "probabilidad_media": 0.2525,
    "pct_alto": 0.0974,
-   "tasa_desierta_historica": 0.2578,
+   "tasa_desierta_historica": 0.2598,
    "oferentes_mediana": 2.0
   },
   {
@@ -82,7 +82,7 @@
    "publicadas": 74,
    "probabilidad_media": 0.2464,
    "pct_alto": 0.1486,
-   "tasa_desierta_historica": 0.2592,
+   "tasa_desierta_historica": 0.2581,
    "oferentes_mediana": 4.0
   }
  ],
