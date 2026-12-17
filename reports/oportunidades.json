@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T18:56-03:00",
+ "generado": "2026-12-17T15:38-03:00",
  "ventana": {
   "dias": 28,
   "hasta": "2026-12-15"
@@ -10,7 +10,7 @@
    "publicadas": 76,
    "probabilidad_media": 0.3395,
    "pct_alto": 0.5263,
-   "tasa_desierta_historica": 0.3196,
+   "tasa_desierta_historica": 0.318,
    "oferentes_mediana": 2.0
   },
   {
@@ -18,7 +18,7 @@
    "publicadas": 81,
    "probabilidad_media": 0.3329,
    "pct_alto": 0.4815,
-   "tasa_desierta_historica": 0.3217,
+   "tasa_desierta_historica": 0.3229,
    "oferentes_mediana": 2.0
   },
   {
@@ -26,7 +26,7 @@
    "publicadas": 35,
    "probabilidad_media": 0.2771,
    "pct_alto": 0.2571,
-   "tasa_desierta_historica": 0.2915,
+   "tasa_desierta_historica": 0.2944,
    "oferentes_mediana": 3.0
   },
   {
@@ -42,7 +42,7 @@
    "publicadas": 169,
    "probabilidad_media": 0.2718,
    "pct_alto": 0.2663,
-   "tasa_desierta_historica": 0.2728,
+   "tasa_desierta_historica": 0.2706,
    "oferentes_mediana": 3.0
   },
   {
@@ -50,7 +50,7 @@
    "publicadas": 164,
    "probabilidad_media": 0.269,
    "pct_alto": 0.1402,
-   "tasa_desierta_historica": 0.2689,
+   "tasa_desierta_historica": 0.2688,
    "oferentes_mediana": 3.0
   },
   {
@@ -58,7 +58,7 @@
    "publicadas": 59,
    "probabilidad_media": 0.2637,
    "pct_alto": 0.339,
-   "tasa_desierta_historica": 0.2262,
+   "tasa_desierta_historica": 0.2249,
    "oferentes_mediana": 4.0
   },
   {
@@ -66,7 +66,7 @@
    "publicadas": 155,
    "probabilidad_media": 0.2533,
    "pct_alto": 0.0968,
-   "tasa_desierta_historica": 0.2593,
+   "tasa_desierta_historica": 0.261,
    "oferentes_mediana": 2.0
   },
   {
@@ -74,7 +74,7 @@
    "publicadas": 127,
    "probabilidad_media": 0.2532,
    "pct_alto": 0.1496,
-   "tasa_desierta_historica": 0.2192,
+   "tasa_desierta_historica": 0.2194,
    "oferentes_mediana": 2.0
   },
   {
@@ -82,7 +82,7 @@
    "publicadas": 71,
    "probabilidad_media": 0.2489,
    "pct_alto": 0.169,
-   "tasa_desierta_historica": 0.2565,
+   "tasa_desierta_historica": 0.2574,
    "oferentes_mediana": 4.0
   }
  ],
