@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T15:38-03:00",
+ "generado": "2026-12-18T15:22-03:00",
  "ventana": {
   "dias": 28,
   "hasta": "2026-12-15"
@@ -88,16 +88,6 @@
  ],
  "abiertas": [
   {
-   "codigo": "2770-182-CO26",
-   "nombre": "SUMINISTRO DE COMBUSTIBLE PARA  MAQUINARIA Y GRUPOS ELECTRÓGENOS DE  LA I. MUNICIPALIDAD DE MAIPÚ",
-   "organismo": "I MUNICIPALIDAD DE MAIPU",
-   "rubro": "Servicios básicos y de información pública",
-   "probabilidad": 0.6313,
-   "nivel": "alto",
-   "cierre": "2026-12-18 11:30",
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2770-182-CO26"
-  },
-  {
    "codigo": "2432-50-CO26",
    "nombre": "Adquisición de vestuario para personal de la DAO",
    "organismo": "I MUNICIPALIDAD ESTACION CENTRAL",
@@ -158,16 +148,6 @@
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5178-22-B226"
   },
   {
-   "codigo": "5067-208-L126",
-   "nombre": "PS 95400 CC 35 - Servicio de mantención de lavavajilla industrial",
-   "organismo": "UNIVERSIDAD DE SANTIAGO DE CHILE",
-   "rubro": "Servicios de producción y fabricación industrial",
-   "probabilidad": 0.5357,
-   "nivel": "alto",
-   "cierre": "2026-12-18 15:00",
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5067-208-L126"
-  },
-  {
    "codigo": "4631-31-CO26",
    "nombre": "PROGRAMA HABITABILIDAD 2025 CONSTRUCTIVIDAD L32-26",
    "organismo": "I MUNICIPALIDAD DE COPIAPO",
@@ -206,6 +186,26 @@
    "nivel": "alto",
    "cierre": "2026-12-28 15:01",
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2775-149-CO26"
+  },
+  {
+   "codigo": "629373-29-CO26",
+   "nombre": "ATENCIÓN PARA LA ADMINISTRACIÓN DE FILAS",
+   "organismo": "CORP MUNICIPAL DE SAN MIGUEL",
+   "rubro": "Equipos y suministros de defensa, orden público, protección y seguridad",
+   "probabilidad": 0.5202,
+   "nivel": "alto",
+   "cierre": "2026-12-21 15:30",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=629373-29-CO26"
+  },
+  {
+   "codigo": "4686-38-CO26",
+   "nombre": "Servicio arrendamiento de bodega externa",
+   "organismo": "Cámara de Diputados de Chile",
+   "rubro": "Servicios de transporte, almacenaje y correo",
+   "probabilidad": 0.5201,
+   "nivel": "alto",
+   "cierre": "2026-12-30 16:00",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4686-38-CO26"
   }
  ],
  "fuente": "Dirección ChileCompra"

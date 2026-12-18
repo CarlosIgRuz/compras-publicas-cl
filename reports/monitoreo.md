@@ -1,16 +1,16 @@
 # Monitoreo del modelo de licitaciones desiertas
 
-Generado: 2026-12-17T18:38:57 · Modelo: 2026-10-24 (54 días)
+Generado: 2026-12-18T18:22:52 · Modelo: 2026-10-24 (55 días)
 
 **No es necesario reentrenar.**
 
 ## 1. ¿Cambiaron los datos?
-Licitaciones publicadas en los últimos 28 días (2026-11-17 → 2026-12-15, n = 7832) frente a la cohorte de entrenamiento (n = 35676). PSI: < 0.1 estable, 0.1–0.25 vigilar, > 0.25 alerta.
+Licitaciones publicadas en los últimos 28 días (2026-11-17 → 2026-12-15, n = 7832) frente a la cohorte de entrenamiento (n = 36063). PSI: < 0.1 estable, 0.1–0.25 vigilar, > 0.25 alerta.
 
 | Variable | PSI | Estado |
 |---|---|---|
-| dia_semana_publicacion | 0.050 | 🟢 estable |
-| rubro_principal | 0.035 | 🟢 estable |
+| dia_semana_publicacion | 0.049 | 🟢 estable |
+| rubro_principal | 0.034 | 🟢 estable |
 | region | 0.012 | 🟢 estable |
 | hora_publicacion | 0.011 | 🟢 estable |
 | tipo | 0.009 | 🟢 estable |
