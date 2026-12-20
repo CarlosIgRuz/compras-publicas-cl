@@ -120,6 +120,42 @@ def test_api_caida_detiene_la_corrida(tmp_path):
     assert c.requests_hechos == 5
 
 
+def test_codigos_rotos_seguidos_no_se_confunden_con_api_caida(tmp_path):
+    # caso real (17-dic-2026): varios códigos seguidos con HTTP 500 mientras la API funciona
+    listados, detalle = crear_listados(tmp_path, {"2026-07-01": ["OK1"], "2026-07-02": [f"R{i}" for i in range(7)] + ["B", "C"]})
+
+    class CodigosRotos(ClienteFalso):
+        def licitacion(self, codigo):
+            if codigo.startswith("R"):
+                self.requests_hechos += 1
+                raise ConnectionError("Fallo al consultar licitaciones.json: HTTP 500")
+            return super().licitacion(codigo)
+
+    c = CodigosRotos()
+    res = extraer_detalle(c, ahora=NOCHE, listados_dir=listados, detalle_dir=detalle)
+    assert res.motivo_fin != "API caída" and res.error is None
+    assert c.pedidos == ["OK1", "OK1", "B", "C"]  # sondeo con OK1 (ya guardado) y siguió
+    assert res.fallidos == 7
+    assert sum(res.requests_por_dia.values()) == c.requests_hechos  # el sondeo cuenta en el cupo
+
+
+def test_api_caida_con_sondeo_fallido_detiene_la_corrida(tmp_path):
+    listados, detalle = crear_listados(tmp_path, {"2026-07-01": ["OK1"]})
+    extraer_detalle(ClienteFalso(), ahora=NOCHE, listados_dir=listados, detalle_dir=detalle)  # OK1 queda guardado
+    with gzip.open(listados / "fecha=2026-07-02.json.gz", "wt", encoding="utf-8") as f:
+        json.dump([{"CodigoExterno": f"X{i}", "CodigoEstado": 8} for i in range(20)], f)
+
+    class Caida(ClienteFalso):
+        def licitacion(self, codigo):
+            self.requests_hechos += 1
+            raise ConnectionError("Fallo al consultar licitaciones.json: HTTP 503")
+
+    c = Caida()
+    res = extraer_detalle(c, ahora=NOCHE, listados_dir=listados, detalle_dir=detalle)
+    assert res.motivo_fin == "API caída"
+    assert c.requests_hechos == 6  # 5 errores + 1 sondeo
+
+
 def test_fuera_de_horario_reduce_tope(tmp_path):
     listados, detalle = crear_listados(tmp_path, {"2026-07-01": [f"X{i}" for i in range(300)]})
     c = ClienteFalso()

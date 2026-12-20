@@ -52,6 +52,7 @@ MODOS = {
 TOPE_REQUESTS = 9000
 MAX_INTENTOS_CODIGO = 2  # corridas distintas; luego el código se guarda como fallido y no se reintenta
 MAX_FALLOS_SEGUIDOS = 5
+MAX_SONDEOS = 5  # sondeos por corrida para distinguir códigos rotos de una API caída (1 request cada uno)
 MAX_ESPERA_MIN = 150  # un disparo que llega hasta 2,5 h antes de las 22:00 espera en vez de terminar  # más que esto se interpreta como API caída y se detiene la corrida
 CUPO_DIARIO = 9000  # la ingesta de listados usa ~1 request/día; el resto queda de margen
 FUERA_DE_HORARIO_MAX = 100
@@ -159,6 +160,17 @@ def usos_previos(bitacora: Path = BITACORA) -> dict[str, int]:
     return usados
 
 
+def api_responde(client: MercadoPublicoClient, guardados: set[str]) -> bool:
+    """Sondeo de 1 request con un código ya descargado bien: distingue códigos rotos de una API caída."""
+    if not guardados:
+        return False
+    try:
+        client.licitacion(min(guardados))
+    except ConnectionError:
+        return False
+    return True
+
+
 def extraer_detalle(
     client: MercadoPublicoClient,
     hoy: date | None = None,
@@ -188,6 +200,7 @@ def extraer_detalle(
     base = client.requests_hechos
     res = Resumen()
     guardados = codigos_guardados(detalle_dir)
+    sondeos = 0
 
     for d in dias_pendientes(hoy, listados_dir, detalle_dir, madurez, desde):
         parcial = ruta_parcial(d, detalle_dir)
@@ -240,6 +253,18 @@ def extraer_detalle(
                 out.write(json.dumps(registro, ensure_ascii=False) + "\n")
                 out.flush()
                 if seguidos >= MAX_FALLOS_SEGUIDOS:
+                    # varios códigos rotos seguidos se parecen a una caída: antes de cortar, se consulta
+                    # un código que ya se descargó bien. Si responde, la API está viva y se sigue.
+                    viva = False
+                    if sondeos < MAX_SONDEOS:
+                        sondeos += 1
+                        antes = client.requests_hechos
+                        viva = api_responde(client, guardados)
+                        res.requests_por_dia[dia] = res.requests_por_dia.get(dia, 0) + client.requests_hechos - antes
+                    if viva:
+                        seguidos = 0
+                        print(f"{MAX_FALLOS_SEGUIDOS} errores seguidos pero la API responde: códigos con error puntual")
+                        continue
                     res.motivo_fin, res.error, cortado = "API caída", registro["error"], True
                     break
         if cortado:  # se cortó a mitad del día: el checkpoint queda para la próxima corrida
