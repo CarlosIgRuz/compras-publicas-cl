@@ -1,89 +1,89 @@
 {
- "generado": "2026-12-19T14:53-03:00",
+ "generado": "2026-12-20T14:56-03:00",
  "ventana": {
   "dias": 28,
-  "hasta": "2026-12-16"
+  "hasta": "2026-12-18"
  },
  "rubros": [
   {
-   "rubro": "Servicios de cuidado personal y domésticos",
-   "publicadas": 81,
-   "probabilidad_media": 0.3347,
-   "pct_alto": 0.4938,
-   "tasa_desierta_historica": 0.3241,
+   "rubro": "Servicios básicos y de información pública",
+   "publicadas": 71,
+   "probabilidad_media": 0.337,
+   "pct_alto": 0.507,
+   "tasa_desierta_historica": 0.3174,
    "oferentes_mediana": 2.0
   },
   {
-   "rubro": "Servicios básicos y de información pública",
-   "publicadas": 74,
-   "probabilidad_media": 0.3295,
+   "rubro": "Servicios de cuidado personal y domésticos",
+   "publicadas": 78,
+   "probabilidad_media": 0.335,
    "pct_alto": 0.5,
-   "tasa_desierta_historica": 0.3177,
+   "tasa_desierta_historica": 0.3226,
    "oferentes_mediana": 2.0
   },
   {
    "rubro": "Combustibles, lubricantes y anticorrosivos",
-   "publicadas": 30,
-   "probabilidad_media": 0.2908,
-   "pct_alto": 0.3667,
-   "tasa_desierta_historica": 0.3361,
+   "publicadas": 35,
+   "probabilidad_media": 0.3028,
+   "pct_alto": 0.4,
+   "tasa_desierta_historica": 0.3333,
    "oferentes_mediana": 2.0
   },
   {
    "rubro": "Maquinaria para minería y perforación",
-   "publicadas": 33,
-   "probabilidad_media": 0.28,
-   "pct_alto": 0.2727,
-   "tasa_desierta_historica": 0.2948,
+   "publicadas": 35,
+   "probabilidad_media": 0.2824,
+   "pct_alto": 0.2286,
+   "tasa_desierta_historica": 0.2925,
    "oferentes_mediana": 3.0
   },
   {
    "rubro": "Servicios de transporte, almacenaje y correo",
-   "publicadas": 289,
-   "probabilidad_media": 0.2791,
-   "pct_alto": 0.1972,
-   "tasa_desierta_historica": 0.2813,
+   "publicadas": 292,
+   "probabilidad_media": 0.2781,
+   "pct_alto": 0.2021,
+   "tasa_desierta_historica": 0.2799,
    "oferentes_mediana": 2.0
   },
   {
    "rubro": "Equipamiento para manejo y estiba de materiales",
-   "publicadas": 55,
-   "probabilidad_media": 0.2733,
-   "pct_alto": 0.3636,
-   "tasa_desierta_historica": 0.2227,
+   "publicadas": 52,
+   "probabilidad_media": 0.2744,
+   "pct_alto": 0.3846,
+   "tasa_desierta_historica": 0.2229,
    "oferentes_mediana": 4.0
   },
   {
    "rubro": "Equipos y suministros de defensa, orden público, protección y seguridad",
-   "publicadas": 162,
-   "probabilidad_media": 0.2731,
-   "pct_alto": 0.2654,
-   "tasa_desierta_historica": 0.2696,
+   "publicadas": 155,
+   "probabilidad_media": 0.27,
+   "pct_alto": 0.2387,
+   "tasa_desierta_historica": 0.267,
    "oferentes_mediana": 3.0
   },
   {
    "rubro": "Vehículos y equipamiento en general",
-   "publicadas": 161,
-   "probabilidad_media": 0.2665,
-   "pct_alto": 0.1242,
-   "tasa_desierta_historica": 0.269,
+   "publicadas": 157,
+   "probabilidad_media": 0.2668,
+   "pct_alto": 0.1274,
+   "tasa_desierta_historica": 0.2699,
    "oferentes_mediana": 3.0
   },
   {
    "rubro": "Servicios de Viajes, alimentación, alojamiento y entretenimiento",
-   "publicadas": 119,
-   "probabilidad_media": 0.2543,
-   "pct_alto": 0.1597,
-   "tasa_desierta_historica": 0.2196,
+   "publicadas": 101,
+   "probabilidad_media": 0.2588,
+   "pct_alto": 0.1881,
+   "tasa_desierta_historica": 0.2197,
    "oferentes_mediana": 2.0
   },
   {
-   "rubro": "Servicios basados en ingeniería, ciencias sociales y tecnología de la información",
-   "publicadas": 163,
-   "probabilidad_media": 0.253,
-   "pct_alto": 0.0982,
-   "tasa_desierta_historica": 0.2606,
-   "oferentes_mediana": 2.0
+   "rubro": "Maquinaria para generación y distribución de energía",
+   "publicadas": 65,
+   "probabilidad_media": 0.2583,
+   "pct_alto": 0.2,
+   "tasa_desierta_historica": 0.2544,
+   "oferentes_mediana": 4.0
   }
  ],
  "abiertas": [
@@ -106,6 +106,16 @@
    "nivel": "alto",
    "cierre": "2026-12-24 10:00",
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4037-99-E226"
+  },
+  {
+   "codigo": "2709-105-CO26",
+   "nombre": "ADQUISICION INSTALACION CONFIGURACION Y PUESTA EN MARCHA EQUIPAMIENTO DE RED NUEVO EDIFICIO CONSISTORIAL",
+   "organismo": "MUNICIPALIDAD DE OVALLE",
+   "rubro": "Servicios básicos y de información pública",
+   "probabilidad": 0.5619,
+   "nivel": "alto",
+   "cierre": "2026-12-24 10:00",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2709-105-CO26"
   },
   {
    "codigo": "3890-279-E226",
@@ -168,6 +178,16 @@
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4631-31-CO26"
   },
   {
+   "codigo": "1211839-97-CO26",
+   "nombre": "SUMINISTRO DE EQUIPOS Y MAT. PARA SISTEMA CCTV",
+   "organismo": "CORP MUNIC EDUC SALUD Y ATENCION",
+   "rubro": "Artículos eléctricos y de iluminación",
+   "probabilidad": 0.5321,
+   "nivel": "alto",
+   "cierre": "2026-12-28 16:00",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1211839-97-CO26"
+  },
+  {
    "codigo": "5276-5-CO26",
    "nombre": "SERVICIO ADQUISICIÓN INSTALACIÓN CERTIFICACIÓN Y MANTENCIÓN DE UN MONTACARGAS ELECTROMECÁNICO PARA LA CENTRAL DE ALIMENTACIÓN",
    "organismo": "SERVICIO DE SALUD OCCIDENTE INSTITUTO TRAUMATOLOGICO DE SANTIAGO",
@@ -186,26 +206,6 @@
    "nivel": "alto",
    "cierre": "2026-12-22 15:00",
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3864-52-I226"
-  },
-  {
-   "codigo": "2658-383-L126",
-   "nombre": "Repuestos Motoniveladora John Deere y Caterpillar",
-   "organismo": "I MUNICIPALIDAD DE ANCUD",
-   "rubro": "Vehículos y equipamiento en general",
-   "probabilidad": 0.5235,
-   "nivel": "alto",
-   "cierre": "2026-12-22 18:14",
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2658-383-L126"
-  },
-  {
-   "codigo": "2775-149-CO26",
-   "nombre": "CONTRATACIÓN SERVICIO DE IMPLEMENTACIÓN DE UN SISTEMA DE TELEPROTECCIÓN QUE CONSIDERA LA PROVISIÓN E INSTALACIÓN DE POSTACIÓN CÁMARAS DE TELEVIGILANCIA Y SISTEMA DE INTEGRACIÓN DE DATOS SEGÚN PROYECTO IPSI-0003",
-   "organismo": "I MUNICIPALIDAD DE RENGO",
-   "rubro": "Equipos y suministros de defensa, orden público, protección y seguridad",
-   "probabilidad": 0.5228,
-   "nivel": "alto",
-   "cierre": "2026-12-28 15:01",
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2775-149-CO26"
   }
  ],
  "fuente": "Dirección ChileCompra"
