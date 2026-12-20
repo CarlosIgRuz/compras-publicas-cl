@@ -404,3 +404,8 @@
 {"codigo": "2495-30-LE26", "descargado": "2026-12-19T22:00:23-03:00", "detalle": null, "error": "Fallo al consultar licitaciones.json: HTTP 500"}
 {"codigo": "3708-60-LE26", "descargado": "2026-12-19T22:00:32-03:00", "detalle": null, "error": "Fallo al consultar licitaciones.json: HTTP 500"}
 {"codigo": "4906-49-LE26", "descargado": "2026-12-19T22:00:41-03:00", "detalle": null, "error": "Fallo al consultar licitaciones.json: HTTP 500"}
+{"codigo": "1057402-230-LE26", "descargado": "2026-12-19T22:05:59-03:00", "detalle": null, "error": "Fallo al consultar licitaciones.json: HTTP 500"}
+{"codigo": "1070620-144-LP26", "descargado": "2026-12-19T22:06:11-03:00", "detalle": null, "error": "Fallo al consultar licitaciones.json: HTTP 500"}
+{"codigo": "1124-7-LE26", "descargado": "2026-12-19T22:06:24-03:00", "detalle": null, "error": "Fallo al consultar licitaciones.json: HTTP 500"}
+{"codigo": "3736-40-LE26", "descargado": "2026-12-19T22:06:32-03:00", "detalle": null, "error": "Fallo al consultar licitaciones.json: HTTP 500"}
+{"codigo": "4429-114-L126", "descargado": "2026-12-19T22:06:40-03:00", "detalle": null, "error": "Fallo al consultar licitaciones.json: HTTP 500"}
