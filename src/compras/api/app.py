@@ -173,6 +173,20 @@ def modelo_json():
     return _modelo_web()
 
 
+@app.get("/comunas.geojson", include_in_schema=False)
+def comunas_geojson():
+    """Límites comunales simplificados para el mapa de obras (Biblioteca del Congreso Nacional)."""
+    return FileResponse(ESTATICOS / "comunas.geojson", media_type="application/geo+json")
+
+
+@app.get("/obras.json", include_in_schema=False)
+def obras_json():
+    ruta = Path(os.environ.get("OBRAS", "reports/obras.json"))
+    if not ruta.exists():
+        raise HTTPException(404, "Aún no hay mapa de obras")
+    return FileResponse(ruta, media_type="application/json")
+
+
 @app.get("/oportunidades.json", include_in_schema=False)
 def oportunidades_json():
     ruta = Path(os.environ.get("OPORTUNIDADES", "reports/oportunidades.json"))

@@ -58,7 +58,16 @@ select
     {{ num_json('d', '$.Items.Cantidad', 'integer') }}                  as n_items,
     {{ num_json('d', '$.CantidadReclamos', 'integer') }}                as cantidad_reclamos,
     {{ num_json('d', '$.Etapas', 'integer') }}                          as etapas,
-    {{ num_json('d', '$.Informada', 'integer') }} = 1                   as informada
+    {{ num_json('d', '$.Informada', 'integer') }} = 1                   as informada,
+
+    -- obra pública (para el mapa de obras): la API marca Obras = 2 en las licitaciones de obra
+    coalesce({{ num_json('d', '$.Obras', 'integer') }} = 2, false)      as marcada_obra,
+    -- duración del contrato; unidad de la API: 1 horas, 2 días, 3 semanas, 4 meses, 5 años. 0 = no informada
+    case when {{ num_json('d', '$.TiempoDuracionContrato') }} > 0 then
+        {{ num_json('d', '$.TiempoDuracionContrato') }} *
+        case {{ num_json('d', '$.UnidadTiempoDuracionContrato', 'integer') }}
+            when 1 then 1.0 / 24 when 2 then 1 when 3 then 7 when 4 then 30 when 5 then 365 end
+    end                                                                 as duracion_contrato_dias
 from crudo
 qualify row_number() over (partition by codigo order by descargado desc) = 1
 {% endmacro %}

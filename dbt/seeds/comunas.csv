@@ -1,0 +1,359 @@
+clave,cod_comuna,comuna,region
+algarrobo,5602,Algarrobo,Región de Valparaíso
+alhue,13502,Alhué,Región Metropolitana de Santiago
+alto bio bio,8314,Alto Biobío,Región del Bío-Bío
+alto biobio,8314,Alto Biobío,Región del Bío-Bío
+alto del carmen,3302,Alto del Carmen,Región de Atacama
+alto hospicio,1107,Alto Hospicio,Región de Tarapacá
+ancud,10202,Ancud,Región de Los Lagos
+andacollo,4103,Andacollo,Región de Coquimbo
+angol,9201,Angol,Región de La Araucanía
+antofagasta,2101,Antofagasta,Región de Antofagasta
+antuco,8302,Antuco,Región del Bío-Bío
+arauco,8202,Arauco,Región del Bío-Bío
+arica,15101,Arica,Región de Arica y Parinacota
+aysen,11201,Aysén,Región de Aysén del Gral.Ibañez del Campo
+buin,13402,Buin,Región Metropolitana de Santiago
+bulnes,16102,Bulnes,Región de Ñuble
+cabildo,5402,Cabildo,Región de Valparaíso
+cabo de hornos,12201,Cabo de Hornos,Región de Magallanes y Antártica Chilena
+cabrero,8303,Cabrero,Región del Bío-Bío
+calama,2201,Calama,Región de Antofagasta
+calbuco,10102,Calbuco,Región de Los Lagos
+caldera,3102,Caldera,Región de Atacama
+calera,5502,Calera,Región de Valparaíso
+calera de tango,13403,Calera de Tango,Región Metropolitana de Santiago
+calle larga,5302,Calle Larga,Región de Valparaíso
+camarones,15102,Camarones,Región de Arica y Parinacota
+camina,1402,Camiña,Región de Tarapacá
+canela,4202,Canela,Región de Coquimbo
+canete,8203,Cañete,Región del Bío-Bío
+carahue,9102,Carahue,Región de La Araucanía
+cartagena,5603,Cartagena,Región de Valparaíso
+casablanca,5102,Casablanca,Región de Valparaíso
+castro,10201,Castro,Región de Los Lagos
+catemu,5702,Catemu,Región de Valparaíso
+cauquenes,7201,Cauquenes,Región del Maule
+cerrillos,13102,Cerrillos,Región Metropolitana de Santiago
+cerro navia,13103,Cerro Navia,Región Metropolitana de Santiago
+chaiten,10401,Chaitén,Región de Los Lagos
+chanaral,3201,Chañaral,Región de Atacama
+chanco,7202,Chanco,Región del Maule
+chepica,6302,Chépica,Región del Libertador Bernardo O'Higgins
+chiguayante,8103,Chiguayante,Región del Bío-Bío
+chile chico,11401,Chile Chico,Región de Aysén del Gral.Ibañez del Campo
+chillan,16101,Chillán,Región de Ñuble
+chillan viejo,16103,Chillán Viejo,Región de Ñuble
+chimbarongo,6303,Chimbarongo,Región del Libertador Bernardo O'Higgins
+chol chol,9121,Cholchol,Región de La Araucanía
+cholchol,9121,Cholchol,Región de La Araucanía
+chonchi,10203,Chonchi,Región de Los Lagos
+cisnes,11202,Cisnes,Región de Aysén del Gral.Ibañez del Campo
+cobquecura,16202,Cobquecura,Región de Ñuble
+cochamo,10103,Cochamó,Región de Los Lagos
+cochrane,11301,Cochrane,Región de Aysén del Gral.Ibañez del Campo
+codegua,6102,Codegua,Región del Libertador Bernardo O'Higgins
+coelemu,16203,Coelemu,Región de Ñuble
+coihueco,16302,Coihueco,Región de Ñuble
+coinco,6103,Coinco,Región del Libertador Bernardo O'Higgins
+colbun,7402,Colbún,Región del Maule
+colchane,1403,Colchane,Región de Tarapacá
+colina,13301,Colina,Región Metropolitana de Santiago
+collipulli,9202,Collipulli,Región de La Araucanía
+coltauco,6104,Coltauco,Región del Libertador Bernardo O'Higgins
+combarbala,4302,Combarbalá,Región de Coquimbo
+concepcion,8101,Concepción,Región del Bío-Bío
+conchali,13104,Conchalí,Región Metropolitana de Santiago
+concon,5103,Concón,Región de Valparaíso
+constitucion,7102,Constitución,Región del Maule
+contulmo,8204,Contulmo,Región del Bío-Bío
+copiapo,3101,Copiapó,Región de Atacama
+coquimbo,4102,Coquimbo,Región de Coquimbo
+coronel,8102,Coronel,Región del Bío-Bío
+corral,14102,Corral,Región de Los Ríos
+coyhaique,11101,Coyhaique,Región de Aysén del Gral.Ibañez del Campo
+cunco,9103,Cunco,Región de La Araucanía
+curacautin,9203,Curacautín,Región de La Araucanía
+curacavi,13503,Curacaví,Región Metropolitana de Santiago
+curaco de velez,10204,Curaco de Vélez,Región de Los Lagos
+curanilahue,8205,Curanilahue,Región del Bío-Bío
+curarrehue,9104,Curarrehue,Región de La Araucanía
+curepto,7103,Curepto,Región del Maule
+curico,7301,Curicó,Región del Maule
+dalcahue,10205,Dalcahue,Región de Los Lagos
+diego de almagro,3202,Diego de Almagro,Región de Atacama
+donihue,6105,Doñihue,Región del Libertador Bernardo O'Higgins
+el bosque,13105,El Bosque,Región Metropolitana de Santiago
+el carmen,16104,El Carmen,Región de Ñuble
+el monte,13602,El Monte,Región Metropolitana de Santiago
+el quisco,5604,El Quisco,Región de Valparaíso
+el tabo,5605,El Tabo,Región de Valparaíso
+empedrado,7104,Empedrado,Región del Maule
+ercilla,9204,Ercilla,Región de La Araucanía
+estacion central,13106,Estación Central,Región Metropolitana de Santiago
+florida,8104,Florida,Región del Bío-Bío
+freire,9105,Freire,Región de La Araucanía
+freirina,3303,Freirina,Región de Atacama
+fresia,10104,Fresia,Región de Los Lagos
+frutillar,10105,Frutillar,Región de Los Lagos
+futaleufu,10402,Futaleufú,Región de Los Lagos
+futrono,14202,Futrono,Región de Los Ríos
+galvarino,9106,Galvarino,Región de La Araucanía
+general lagos,15202,General Lagos,Región de Arica y Parinacota
+gorbea,9107,Gorbea,Región de La Araucanía
+graneros,6106,Graneros,Región del Libertador Bernardo O'Higgins
+guaitecas,11203,Guaitecas,Región de Aysén del Gral.Ibañez del Campo
+hijuelas,5503,Hijuelas,Región de Valparaíso
+hualaihue,10403,Hualaihué,Región de Los Lagos
+hualane,7302,Hualañé,Región del Maule
+hualpen,8112,Hualpén,Región del Bío-Bío
+hualqui,8105,Hualqui,Región del Bío-Bío
+huara,1404,Huara,Región de Tarapacá
+huasco,3304,Huasco,Región de Atacama
+huechuraba,13107,Huechuraba,Región Metropolitana de Santiago
+illapel,4201,Illapel,Región de Coquimbo
+independencia,13108,Independencia,Región Metropolitana de Santiago
+iquique,1101,Iquique,Región de Tarapacá
+isla de maipo,13603,Isla de Maipo,Región Metropolitana de Santiago
+isla de pascua,5201,Isla de Pascua,Región de Valparaíso
+juan fernandez,5104,Juan Fernández,Región de Valparaíso
+la calera,5502,Calera,Región de Valparaíso
+la cisterna,13109,La Cisterna,Región Metropolitana de Santiago
+la cruz,5504,La Cruz,Región de Valparaíso
+la estrella,6202,La Estrella,Región del Libertador Bernardo O'Higgins
+la florida,13110,La Florida,Región Metropolitana de Santiago
+la granja,13111,La Granja,Región Metropolitana de Santiago
+la higuera,4104,La Higuera,Región de Coquimbo
+la ligua,5401,La Ligua,Región de Valparaíso
+la pintana,13112,La Pintana,Región Metropolitana de Santiago
+la reina,13113,La Reina,Región Metropolitana de Santiago
+la serena,4101,La Serena,Región de Coquimbo
+la union,14201,La Unión,Región de Los Ríos
+lago ranco,14203,Lago Ranco,Región de Los Ríos
+lago verde,11102,Lago Verde,Región de Aysén del Gral.Ibañez del Campo
+laguna blanca,12102,Laguna Blanca,Región de Magallanes y Antártica Chilena
+laja,8304,Laja,Región del Bío-Bío
+lampa,13302,Lampa,Región Metropolitana de Santiago
+lanco,14103,Lanco,Región de Los Ríos
+las cabras,6107,Las Cabras,Región del Libertador Bernardo O'Higgins
+las condes,13114,Las Condes,Región Metropolitana de Santiago
+las guaitecas,11203,Guaitecas,Región de Aysén del Gral.Ibañez del Campo
+lautaro,9108,Lautaro,Región de La Araucanía
+lebu,8201,Lebu,Región del Bío-Bío
+licanten,7303,Licantén,Región del Maule
+limache,5802,Limache,Región de Valparaíso
+linares,7401,Linares,Región del Maule
+litueche,6203,Litueche,Región del Libertador Bernardo O'Higgins
+llaillay,5703,Llaillay,Región de Valparaíso
+llanquihue,10107,Llanquihue,Región de Los Lagos
+llay llay,5703,Llaillay,Región de Valparaíso
+lo barnechea,13115,Lo Barnechea,Región Metropolitana de Santiago
+lo espejo,13116,Lo Espejo,Región Metropolitana de Santiago
+lo prado,13117,Lo Prado,Región Metropolitana de Santiago
+lolol,6304,Lolol,Región del Libertador Bernardo O'Higgins
+loncoche,9109,Loncoche,Región de La Araucanía
+longavi,7403,Longaví,Región del Maule
+lonquimay,9205,Lonquimay,Región de La Araucanía
+los alamos,8206,Los Alamos,Región del Bío-Bío
+los andes,5301,Los Andes,Región de Valparaíso
+los angeles,8301,Los Angeles,Región del Bío-Bío
+los lagos,14104,Los Lagos,Región de Los Ríos
+los muermos,10106,Los Muermos,Región de Los Lagos
+los sauces,9206,Los Sauces,Región de La Araucanía
+los vilos,4203,Los Vilos,Región de Coquimbo
+lota,8106,Lota,Región del Bío-Bío
+lumaco,9207,Lumaco,Región de La Araucanía
+machali,6108,Machalí,Región del Libertador Bernardo O'Higgins
+macul,13118,Macul,Región Metropolitana de Santiago
+mafil,14105,Máfil,Región de Los Ríos
+maipu,13119,Maipú,Región Metropolitana de Santiago
+malloa,6109,Malloa,Región del Libertador Bernardo O'Higgins
+marchigue,6204,Marchigüe,Región del Libertador Bernardo O'Higgins
+maria elena,2302,María Elena,Región de Antofagasta
+maria pinto,13504,María Pinto,Región Metropolitana de Santiago
+mariquina,14106,Mariquina,Región de Los Ríos
+maule,7105,Maule,Región del Maule
+maullin,10108,Maullín,Región de Los Lagos
+mejillones,2102,Mejillones,Región de Antofagasta
+melipeuco,9110,Melipeuco,Región de La Araucanía
+melipilla,13501,Melipilla,Región Metropolitana de Santiago
+molina,7304,Molina,Región del Maule
+monte patria,4303,Monte Patria,Región de Coquimbo
+mostazal,6110,Mostazal,Región del Libertador Bernardo O'Higgins
+mulchen,8305,Mulchén,Región del Bío-Bío
+nacimiento,8306,Nacimiento,Región del Bío-Bío
+nancagua,6305,Nancagua,Región del Libertador Bernardo O'Higgins
+natales,12401,Natales,Región de Magallanes y Antártica Chilena
+navidad,6205,Navidad,Región del Libertador Bernardo O'Higgins
+negrete,8307,Negrete,Región del Bío-Bío
+ninhue,16204,Ninhue,Región de Ñuble
+niquen,16303,Ñiquén,Región de Ñuble
+nogales,5506,Nogales,Región de Valparaíso
+nueva imperial,9111,Nueva Imperial,Región de La Araucanía
+nunoa,13120,Ñuñoa,Región Metropolitana de Santiago
+o higgins,11302,O'Higgins,Región de Aysén del Gral.Ibañez del Campo
+olivar,6111,Olivar,Región del Libertador Bernardo O'Higgins
+ollague,2202,Ollagüe,Región de Antofagasta
+olmue,5803,Olmué,Región de Valparaíso
+osorno,10301,Osorno,Región de Los Lagos
+ovalle,4301,Ovalle,Región de Coquimbo
+padre hurtado,13604,Padre Hurtado,Región Metropolitana de Santiago
+padre las casas,9112,Padre Las Casas,Región de La Araucanía
+paihuano,4105,Paihuano,Región de Coquimbo
+paillaco,14107,Paillaco,Región de Los Ríos
+paine,13404,Paine,Región Metropolitana de Santiago
+palena,10404,Palena,Región de Los Lagos
+palmilla,6306,Palmilla,Región del Libertador Bernardo O'Higgins
+panguipulli,14108,Panguipulli,Región de Los Ríos
+panquehue,5704,Panquehue,Región de Valparaíso
+papudo,5403,Papudo,Región de Valparaíso
+paredones,6206,Paredones,Región del Libertador Bernardo O'Higgins
+parral,7404,Parral,Región del Maule
+pedro aguirre cerda,13121,Pedro Aguirre Cerda,Región Metropolitana de Santiago
+pelarco,7106,Pelarco,Región del Maule
+pelluhue,7203,Pelluhue,Región del Maule
+pemuco,16105,Pemuco,Región de Ñuble
+penaflor,13605,Peñaflor,Región Metropolitana de Santiago
+penalolen,13122,Peñalolén,Región Metropolitana de Santiago
+pencahue,7107,Pencahue,Región del Maule
+penco,8107,Penco,Región del Bío-Bío
+peralillo,6307,Peralillo,Región del Libertador Bernardo O'Higgins
+perquenco,9113,Perquenco,Región de La Araucanía
+petorca,5404,Petorca,Región de Valparaíso
+peumo,6112,Peumo,Región del Libertador Bernardo O'Higgins
+pica,1405,Pica,Región de Tarapacá
+pichidegua,6113,Pichidegua,Región del Libertador Bernardo O'Higgins
+pichilemu,6201,Pichilemu,Región del Libertador Bernardo O'Higgins
+pinto,16106,Pinto,Región de Ñuble
+pirque,13202,Pirque,Región Metropolitana de Santiago
+pitrufquen,9114,Pitrufquén,Región de La Araucanía
+placilla,6308,Placilla,Región del Libertador Bernardo O'Higgins
+portezuelo,16205,Portezuelo,Región de Ñuble
+porvenir,12301,Porvenir,Región de Magallanes y Antártica Chilena
+pozo almonte,1401,Pozo Almonte,Región de Tarapacá
+primavera,12302,Primavera,Región de Magallanes y Antártica Chilena
+providencia,13123,Providencia,Región Metropolitana de Santiago
+puchuncavi,5105,Puchuncaví,Región de Valparaíso
+pucon,9115,Pucón,Región de La Araucanía
+pudahuel,13124,Pudahuel,Región Metropolitana de Santiago
+puente alto,13201,Puente Alto,Región Metropolitana de Santiago
+puerto montt,10101,Puerto Montt,Región de Los Lagos
+puerto natales,12401,Natales,Región de Magallanes y Antártica Chilena
+puerto octay,10302,Puerto Octay,Región de Los Lagos
+puerto saavedra,9116,Saavedra,Región de La Araucanía
+puerto varas,10109,Puerto Varas,Región de Los Lagos
+pumanque,6309,Pumanque,Región del Libertador Bernardo O'Higgins
+punitaqui,4304,Punitaqui,Región de Coquimbo
+punta arenas,12101,Punta Arenas,Región de Magallanes y Antártica Chilena
+puqueldon,10206,Puqueldón,Región de Los Lagos
+puren,9208,Purén,Región de La Araucanía
+purranque,10303,Purranque,Región de Los Lagos
+putaendo,5705,Putaendo,Región de Valparaíso
+putre,15201,Putre,Región de Arica y Parinacota
+puyehue,10304,Puyehue,Región de Los Lagos
+queilen,10207,Queilén,Región de Los Lagos
+quellon,10208,Quellón,Región de Los Lagos
+quemchi,10209,Quemchi,Región de Los Lagos
+quilaco,8308,Quilaco,Región del Bío-Bío
+quilicura,13125,Quilicura,Región Metropolitana de Santiago
+quilleco,8309,Quilleco,Región del Bío-Bío
+quillon,16107,Quillón,Región de Ñuble
+quillota,5501,Quillota,Región de Valparaíso
+quilpue,5801,Quilpué,Región de Valparaíso
+quinchao,10210,Quinchao,Región de Los Lagos
+quinta de tilcoco,6114,Quinta de Tilcoco,Región del Libertador Bernardo O'Higgins
+quinta normal,13126,Quinta Normal,Región Metropolitana de Santiago
+quintero,5107,Quintero,Región de Valparaíso
+quirihue,16201,Quirihue,Región de Ñuble
+rancagua,6101,Rancagua,Región del Libertador Bernardo O'Higgins
+ranquil,16206,Ranquil,Región de Ñuble
+rauco,7305,Rauco,Región del Maule
+recoleta,13127,Recoleta,Región Metropolitana de Santiago
+renaico,9209,Renaico,Región de La Araucanía
+renca,13128,Renca,Región Metropolitana de Santiago
+rengo,6115,Rengo,Región del Libertador Bernardo O'Higgins
+requinoa,6116,Requínoa,Región del Libertador Bernardo O'Higgins
+retiro,7405,Retiro,Región del Maule
+rinconada,5303,Rinconada,Región de Valparaíso
+rio bueno,14204,Río Bueno,Región de Los Ríos
+rio claro,7108,Río Claro,Región del Maule
+rio hurtado,4305,Río Hurtado,Región de Coquimbo
+rio ibanez,11402,Río Ibáñez,Región de Aysén del Gral.Ibañez del Campo
+rio negro,10305,Río Negro,Región de Los Lagos
+rio verde,12103,Río Verde,Región de Magallanes y Antártica Chilena
+romeral,7306,Romeral,Región del Maule
+saavedra,9116,Saavedra,Región de La Araucanía
+sagrada familia,7307,Sagrada Familia,Región del Maule
+salamanca,4204,Salamanca,Región de Coquimbo
+san antonio,5601,San Antonio,Región de Valparaíso
+san bernardo,13401,San Bernardo,Región Metropolitana de Santiago
+san carlos,16301,San Carlos,Región de Ñuble
+san clemente,7109,San Clemente,Región del Maule
+san esteban,5304,San Esteban,Región de Valparaíso
+san fabian,16304,San Fabián,Región de Ñuble
+san felipe,5701,San Felipe,Región de Valparaíso
+san fernando,6301,San Fernando,Región del Libertador Bernardo O'Higgins
+san gregorio,12104,San Gregorio,Región de Magallanes y Antártica Chilena
+san ignacio,16108,San Ignacio,Región de Ñuble
+san javier,7406,San Javier,Región del Maule
+san joaquin,13129,San Joaquín,Región Metropolitana de Santiago
+san jose de maipo,13203,San José de Maipo,Región Metropolitana de Santiago
+san juan de la costa,10306,San Juan de la Costa,Región de Los Lagos
+san miguel,13130,San Miguel,Región Metropolitana de Santiago
+san nicolas,16305,San Nicolás,Región de Ñuble
+san pablo,10307,San Pablo,Región de Los Lagos
+san pedro,13505,San Pedro,Región Metropolitana de Santiago
+san pedro de atacama,2203,San Pedro de Atacama,Región de Antofagasta
+san pedro de la paz,8108,San Pedro de la Paz,Región del Bío-Bío
+san rafael,7110,San Rafael,Región del Maule
+san ramon,13131,San Ramón,Región Metropolitana de Santiago
+san rosendo,8310,San Rosendo,Región del Bío-Bío
+san vicente,6117,San Vicente,Región del Libertador Bernardo O'Higgins
+san vicente de tagua tagua,6117,San Vicente,Región del Libertador Bernardo O'Higgins
+santa barbara,8311,Santa Bárbara,Región del Bío-Bío
+santa cruz,6310,Santa Cruz,Región del Libertador Bernardo O'Higgins
+santa juana,8109,Santa Juana,Región del Bío-Bío
+santa maria,5706,Santa María,Región de Valparaíso
+santiago,13101,Santiago,Región Metropolitana de Santiago
+santiago centro,13101,Santiago,Región Metropolitana de Santiago
+santo domingo,5606,Santo Domingo,Región de Valparaíso
+sierra gorda,2103,Sierra Gorda,Región de Antofagasta
+talagante,13601,Talagante,Región Metropolitana de Santiago
+talca,7101,Talca,Región del Maule
+talcahuano,8110,Talcahuano,Región del Bío-Bío
+taltal,2104,Taltal,Región de Antofagasta
+temuco,9101,Temuco,Región de La Araucanía
+teno,7308,Teno,Región del Maule
+teodoro schmidt,9117,Teodoro Schmidt,Región de La Araucanía
+tierra amarilla,3103,Tierra Amarilla,Región de Atacama
+til til,13303,Tiltil,Región Metropolitana de Santiago
+tiltil,13303,Tiltil,Región Metropolitana de Santiago
+timaukel,12303,Timaukel,Región de Magallanes y Antártica Chilena
+tirua,8207,Tirúa,Región del Bío-Bío
+tocopilla,2301,Tocopilla,Región de Antofagasta
+tolten,9118,Toltén,Región de La Araucanía
+tome,8111,Tomé,Región del Bío-Bío
+torres del paine,12402,Torres del Paine,Región de Magallanes y Antártica Chilena
+torres del payne,12402,Torres del Paine,Región de Magallanes y Antártica Chilena
+tortel,11303,Tortel,Región de Aysén del Gral.Ibañez del Campo
+traiguen,9210,Traiguén,Región de La Araucanía
+treguaco,16207,Treguaco,Región de Ñuble
+trehuaco,16207,Treguaco,Región de Ñuble
+tucapel,8312,Tucapel,Región del Bío-Bío
+valdivia,14101,Valdivia,Región de Los Ríos
+vallenar,3301,Vallenar,Región de Atacama
+valparaiso,5101,Valparaíso,Región de Valparaíso
+vichuquen,7309,Vichuquén,Región del Maule
+victoria,9211,Victoria,Región de La Araucanía
+vicuna,4106,Vicuña,Región de Coquimbo
+vilcun,9119,Vilcún,Región de La Araucanía
+villa alegre,7407,Villa Alegre,Región del Maule
+villa alemana,5804,Villa Alemana,Región de Valparaíso
+villarrica,9120,Villarrica,Región de La Araucanía
+vina del mar,5109,Viña del Mar,Región de Valparaíso
+vitacura,13132,Vitacura,Región Metropolitana de Santiago
+yerbas buenas,7408,Yerbas Buenas,Región del Maule
+yumbel,8313,Yumbel,Región del Bío-Bío
+yungay,16109,Yungay,Región de Ñuble
+zapallar,5405,Zapallar,Región de Valparaíso
+zona sin demarcar,0,Zona sin demarcar,Zona sin demarcar

@@ -3,10 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>¿Quedará desierta?</title>
-<meta name="description" content="Estima, al momento de publicarla, la probabilidad de que una licitación pública chilena quede desierta.">
+<title>Licitaciones públicas de Chile · riesgo de desierta y mapa de obras</title>
+<meta name="description" content="Estima, al momento de publicarla, la probabilidad de que una licitación pública chilena quede desierta, y muestra en un mapa dónde se adjudican y licitan obras de construcción.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&family=Zilla+Slab:wght@500;700&display=swap" rel="stylesheet">
 <style>
   :root {
@@ -38,7 +39,7 @@
     margin: 0 0 12px; letter-spacing: -0.01em;
   }
   header p { margin: 0; max-width: 64ch; color: var(--tinta-suave); }
-  .cuerpo { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 32px; margin-top: 32px; align-items: start; }
+  .cuerpo { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 32px; margin-top: 8px; align-items: start; }
   @media (max-width: 820px) { .cuerpo { grid-template-columns: 1fr; } }
 
   form.ficha { background: var(--hoja); border: 1px solid var(--linea); border-radius: var(--radio); padding: 24px; }
@@ -110,6 +111,57 @@
   .factores .baja { color: var(--bajo); font-weight: 600; white-space: nowrap; }
   .organismo { font-size: 14px; color: var(--tinta-suave); margin-top: 16px; }
   .error { color: var(--alto); margin-top: 12px; }
+
+  /* pestañas */
+  .pestanas { display: flex; gap: 4px; margin-top: 28px; border-bottom: 1px solid var(--linea); }
+  .pestanas button {
+    background: transparent; border: 0; border-bottom: 3px solid transparent; border-radius: 0;
+    color: var(--tinta-suave); padding: 12px 14px 10px; font-weight: 600; margin-bottom: -1px;
+  }
+  .pestanas button[aria-selected="true"] { color: var(--tinta); border-bottom-color: var(--accion); }
+  .pestanas button:hover { color: var(--tinta); }
+
+  /* mapa de obras */
+  .mapa-intro { max-width: 72ch; color: var(--tinta-suave); margin: 24px 0 16px; }
+  .filtros { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: end; margin-bottom: 16px; }
+  .filtros fieldset { border: 0; padding: 0; margin: 0; }
+  .filtros legend, .filtros label { font-size: 14px; font-weight: 500; margin-bottom: 6px; padding: 0; }
+  .segmentos { display: inline-flex; border: 1px solid var(--linea); border-radius: 4px; overflow: hidden; background: var(--hoja); }
+  .segmentos label { margin: 0; font-weight: 500; cursor: pointer; }
+  .segmentos input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+  .segmentos span { display: block; padding: 8px 12px; font-size: 14px; border-left: 1px solid var(--linea); }
+  .segmentos label:first-child span { border-left: 0; }
+  .segmentos input:checked + span { background: var(--accion); color: #fff; }
+  .segmentos input:focus-visible + span { outline: 3px solid var(--accion); outline-offset: -3px; }
+  .filtros select { width: auto; min-width: 180px; }
+  .mapa-cuerpo { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: 24px; align-items: start; }
+  @media (max-width: 820px) { .mapa-cuerpo { grid-template-columns: 1fr; } }
+  #mapa { height: 620px; border: 1px solid var(--linea); border-radius: var(--radio); background: var(--hoja); }
+  @media (max-width: 820px) { #mapa { height: 440px; } }
+  .leaflet-container { font: inherit; }
+  .mapa-leyenda { background: var(--hoja); color: var(--tinta); padding: 8px 10px; border-radius: 4px; font-size: 12px; line-height: 1.4; box-shadow: 0 1px 4px rgba(0,0,0,.25); }
+  .mapa-leyenda i { display: inline-block; width: 14px; height: 10px; margin-right: 6px; vertical-align: middle; border: 1px solid rgba(0,0,0,.15); }
+  @media (max-width: 520px) { .mapa-leyenda { font-size: 11px; padding: 6px 8px; } }
+  .panel-obras { background: var(--hoja); border: 1px solid var(--linea); border-radius: var(--radio); padding: 20px; max-height: 620px; overflow: auto; }
+  .panel-obras h2 { font-size: 17px; font-weight: 600; margin: 0 0 4px; }
+  .resumen-obras { display: flex; gap: 24px; margin: 12px 0 4px; }
+  .resumen-obras div { font: 700 26px/1.1 "Zilla Slab", Georgia, serif; }
+  .resumen-obras small { display: block; font: 400 13px/1.3 "Public Sans", sans-serif; color: var(--tinta-suave); }
+  .comunas-top { width: 100%; border-collapse: collapse; font-size: 14px; }
+  .comunas-top th { text-align: left; font-weight: 500; color: var(--tinta-suave); font-size: 13px; padding: 0 0 6px; }
+  .comunas-top th:nth-child(n+2), .comunas-top td:nth-child(n+2) { text-align: right; white-space: nowrap; padding-left: 10px; }
+  .comunas-top td { border-top: 1px solid var(--linea); padding: 8px 0; }
+  .comunas-top button { background: none; border: 0; padding: 0; color: var(--accion); font: 500 14px/1.4 "Public Sans", sans-serif; text-align: left; text-decoration: underline; text-underline-offset: 3px; }
+  .lista-obras { list-style: none; padding: 0; margin: 12px 0 0; }
+  .lista-obras li { border-top: 1px solid var(--linea); padding: 12px 0; }
+  .lista-obras a { color: var(--tinta); font-weight: 500; text-decoration: underline; text-decoration-color: var(--linea); text-underline-offset: 3px; }
+  .lista-obras a:hover { text-decoration-color: var(--accion); }
+  .lista-obras .datos { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 13px; color: var(--tinta-suave); margin-top: 4px; }
+  .lista-obras .datos b { color: var(--tinta); font-weight: 600; }
+  .etiqueta { display: inline-block; font-size: 12px; font-weight: 600; padding: 1px 6px; border-radius: 3px; margin-right: 6px; vertical-align: 1px; }
+  .etiqueta.a { background: color-mix(in srgb, var(--accion) 14%, transparent); color: var(--accion); }
+  .etiqueta.p { background: color-mix(in srgb, var(--medio) 16%, transparent); color: var(--medio); }
+  .volver { margin-bottom: 12px; padding: 8px 12px; font-size: 14px; }
   footer { margin-top: 48px; font-size: 13px; color: var(--tinta-suave); max-width: 72ch; }
   footer a { color: var(--accion); }
 </style>
@@ -117,10 +169,17 @@
 <body>
 <div class="pagina">
   <header>
-    <h1>¿Quedará desierta esta licitación?</h1>
-    <p>Una de cada cinco licitaciones públicas en Chile termina desierta. Ingresa los datos que se conocen al publicarla y el modelo estima ese riesgo, con los factores que más pesaron.</p>
+    <h1>Licitaciones públicas de Chile</h1>
+    <p>Datos abiertos de Mercado Público, actualizados cada día.</p>
   </header>
 
+  <nav class="pestanas" role="tablist" aria-label="Secciones">
+    <button role="tab" id="tab-riesgo" aria-controls="panel-riesgo" aria-selected="true">Riesgo de desierta</button>
+    <button role="tab" id="tab-mapa" aria-controls="panel-mapa" aria-selected="false" tabindex="-1">Mapa de obras</button>
+  </nav>
+
+  <section id="panel-riesgo" role="tabpanel" aria-labelledby="tab-riesgo">
+  <p class="mapa-intro">Una de cada cinco licitaciones públicas en Chile termina desierta. Ingresa los datos que se conocen al publicarla y el modelo estima ese riesgo, con los factores que más pesaron.</p>
   <div class="cuerpo">
     <form class="ficha" id="ficha" novalidate>
       <h2>Datos de la licitación</h2>
@@ -182,6 +241,37 @@
       </section>
     </aside>
   </div>
+  </section>
+
+  <section id="panel-mapa" role="tabpanel" aria-labelledby="tab-mapa" hidden>
+    <p class="mapa-intro">Dónde se están adjudicando y licitando obras de construcción. Pensado para quien ofrece alojamiento a trabajadores o arriendo de equipos: las obras grandes y largas traen cuadrillas durante meses, y la empresa que ganó es el contacto. <span id="mapa-nota"></span></p>
+    <div class="filtros">
+      <fieldset>
+        <legend>Mostrar</legend>
+        <div class="segmentos">
+          <label><input type="radio" name="situacion" value="a" checked><span>Adjudicadas</span></label>
+          <label><input type="radio" name="situacion" value="p"><span>Abiertas</span></label>
+          <label><input type="radio" name="situacion" value="ap"><span>Ambas</span></label>
+        </div>
+      </fieldset>
+      <div>
+        <label for="monto-min">Monto mínimo</label>
+        <select id="monto-min">
+          <option value="0">Todas</option>
+          <option value="50000000">$50 millones</option>
+          <option value="100000000" selected>$100 millones</option>
+          <option value="500000000">$500 millones</option>
+        </select>
+      </div>
+    </div>
+    <div class="mapa-cuerpo">
+      <div id="mapa" role="region" aria-label="Mapa de Chile con el monto de obras por comuna"></div>
+      <aside class="panel-obras" id="panel-obras" aria-live="polite">
+        <div class="vacio">Cargando obras…</div>
+      </aside>
+    </div>
+    <p class="nota" style="margin-top:12px">Obras: licitaciones de construcción de edificios y obras civiles (sin mantención). Ubicación: la comuna que nombra la obra o, si no nombra ninguna, la del organismo comprador; por eso algunas obras de organismos centrales aparecen en Santiago. Con monto desconocido solo se muestran si eliges “Todas”. Fuente: Dirección ChileCompra. Límites comunales: Biblioteca del Congreso Nacional.</p>
+  </section>
 
   <footer>
     Modelo LightGBM entrenado con licitaciones publicadas entre abril y junio de 2026. En datos que no vio al entrenar, el 10% de licitaciones que marca como más riesgosas quedó desierta el 40% de las veces, el doble que el promedio. Es una estimación para priorizar revisiones, no una garantía.
@@ -190,6 +280,7 @@
   </footer>
 </div>
 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script src="modelo.js"></script>
 <script>
 const TIPOS = {
@@ -333,6 +424,170 @@ async function cargarOportunidades() {
 }
 
 cargarOportunidades();
+
+// ---------- pestañas ----------
+const PESTANAS = { riesgo: $("tab-riesgo"), mapa: $("tab-mapa") };
+function abrir(nombre, foco = false) {
+  for (const [n, tab] of Object.entries(PESTANAS)) {
+    const activa = n === nombre;
+    tab.setAttribute("aria-selected", activa);
+    tab.tabIndex = activa ? 0 : -1;
+    $("panel-" + n).hidden = !activa;
+  }
+  if (foco) PESTANAS[nombre].focus();
+  history.replaceState(null, "", nombre === "mapa" ? "#mapa" : location.pathname + location.search);
+  if (nombre === "mapa") iniciarMapa();
+}
+Object.entries(PESTANAS).forEach(([n, tab]) => {
+  tab.addEventListener("click", () => abrir(n));
+  tab.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowRight" || e.key === "ArrowLeft") abrir(n === "riesgo" ? "mapa" : "riesgo", true);
+  });
+});
+
+// ---------- mapa de obras ----------
+const FUENTES_OBRAS = [
+  "https://raw.githubusercontent.com/CarlosIgRuz/compras-publicas-cl/main/reports/obras.json",
+  "obras.json",
+];
+const URL_FICHA = "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=";
+const COLORES = ["#DCE6F2", "#A9C2E3", "#6F98D0", "#3B6DB5", "#1F4B8C"];
+let mapa = null, capa = null, obras = [], nombres = {}, seleccion = null, cortes = [];
+
+const millones = (m) => m >= 1e9
+  ? "$" + (m / 1e9).toLocaleString("es-CL", { maximumFractionDigits: 1 }) + " mil millones"
+  : "$" + Math.round(m / 1e6).toLocaleString("es-CL") + " millones";
+const duracion = (d) => d >= 60 ? Math.round(d / 30) + " meses" : d + " días";
+const fechaCorta = (f) => new Date(f + "T12:00").toLocaleDateString("es-CL", { day: "numeric", month: "short", year: "numeric" });
+const capital = (t) => t.toLowerCase().replace(/^./, (c) => c.toUpperCase());
+
+async function cargarJSON(fuentes) {
+  for (const url of fuentes) {
+    try { const r = await fetch(url, { cache: "no-cache" }); if (r.ok) return await r.json(); } catch (e) { /* siguiente */ }
+  }
+  throw new Error("sin datos");
+}
+
+let mapaIniciado = false;
+async function iniciarMapa() {
+  if (mapaIniciado) { mapa && mapa.invalidateSize(); return; }
+  mapaIniciado = true;
+  try {
+    const [d, geo] = await Promise.all([cargarJSON(FUENTES_OBRAS), fetch("comunas.geojson").then((r) => r.json())]);
+    obras = d.obras;
+    geo.features.forEach((f) => { nombres[f.properties.cod] = f.properties.comuna; });
+    const v = d.ventana;
+    $("mapa-nota").textContent = `Adjudicadas entre el ${fechaCorta(v.desde)} y el ${fechaCorta(v.hasta)}; abiertas al día de hoy. Se actualiza cada día.`;
+    const oscuro = matchMedia("(prefers-color-scheme: dark)").matches;
+    mapa = L.map("mapa", { zoomSnap: 0.5, scrollWheelZoom: false }).fitBounds([[-55.8, -75.8], [-17.5, -66.4]]);
+    L.tileLayer(`https://{s}.basemaps.cartocdn.com/${oscuro ? "dark_all" : "light_all"}/{z}/{x}/{y}{r}.png`, {
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>',
+      subdomains: "abcd", maxZoom: 14,
+    }).addTo(mapa);
+    capa = L.geoJSON(geo, { style: estilo, onEachFeature: (f, l) => {
+      l.on("click", () => elegir(f.properties.cod));
+      l.on("mouseover", () => l.setStyle({ weight: 2, color: "#1D2B3A" }));
+      l.on("mouseout", () => capa.resetStyle(l));
+      l.bindTooltip(() => tooltip(f.properties.cod), { sticky: true });
+    } }).addTo(mapa);
+    const leyenda = L.control({ position: "topright" });
+    leyenda.onAdd = () => { const div = L.DomUtil.create("div", "mapa-leyenda"); div.id = "leyenda"; return div; };
+    leyenda.addTo(mapa);
+    document.querySelectorAll('input[name="situacion"]').forEach((r) => r.addEventListener("change", actualizar));
+    $("monto-min").addEventListener("change", actualizar);
+    actualizar();
+  } catch (e) {
+    $("panel-obras").innerHTML = '<div class="vacio">No se pudieron cargar las obras. Recarga la página.</div>';
+  }
+}
+
+function filtradas() {
+  const sit = document.querySelector('input[name="situacion"]:checked').value;
+  const min = Number($("monto-min").value);
+  return obras.filter((o) => sit.includes(o.s) && (min === 0 || (o.m ?? 0) >= min));
+}
+
+let porComuna = {};
+function actualizar() {
+  porComuna = {};
+  for (const o of filtradas()) {
+    const c = (porComuna[o.k] ??= { n: 0, monto: 0, obras: [] });
+    c.n += 1; c.monto += o.m ?? 0; c.obras.push(o);
+  }
+  // 5 tramos por cuantiles del monto total de las comunas con obras
+  const montos = Object.values(porComuna).map((c) => c.monto).filter((m) => m > 0).sort((a, b) => a - b);
+  cortes = [0.2, 0.4, 0.6, 0.8].map((q) => montos[Math.floor(q * (montos.length - 1))] ?? 0);
+  capa.setStyle(estilo);
+  $("leyenda").innerHTML = "<b>Monto total por comuna</b><br>" + COLORES.map((col, i) => {
+    const desde = i === 0 ? 0 : cortes[i - 1];
+    const texto = i === COLORES.length - 1 ? `más de ${millones(desde)}` : `hasta ${millones(cortes[i])}`;
+    return `<i style="background:${col}"></i>${texto}`;
+  }).join("<br>");
+  if (seleccion && !porComuna[seleccion]) seleccion = null;
+  seleccion ? panelComuna(seleccion) : panelRanking();
+}
+
+function color(monto) {
+  let i = 0; while (i < cortes.length && monto > cortes[i]) i++;
+  return COLORES[i];
+}
+
+function estilo(f) {
+  const c = porComuna[f.properties.cod];
+  const elegida = f.properties.cod === seleccion;
+  return c ? { fillColor: color(c.monto), fillOpacity: 0.78, color: elegida ? "#B3261E" : "#ffffff", weight: elegida ? 3 : 0.6 }
+           : { fillOpacity: 0, color: "#8A99A8", weight: 0.3 };
+}
+
+function tooltip(cod) {
+  const c = porComuna[cod];
+  return `<b>${esc(nombres[cod])}</b><br>` + (c ? `${c.n} obra${c.n > 1 ? "s" : ""} · ${c.monto ? millones(c.monto) : "monto no informado"}` : "Sin obras con estos filtros");
+}
+
+function elegir(cod) {
+  seleccion = porComuna[cod] ? cod : null;
+  capa.setStyle(estilo);
+  seleccion ? panelComuna(cod) : panelRanking();
+}
+
+function panelRanking() {
+  const filas = Object.entries(porComuna).sort((a, b) => b[1].monto - a[1].monto).slice(0, 12);
+  const total = Object.values(porComuna).reduce((s, c) => ({ n: s.n + c.n, monto: s.monto + c.monto }), { n: 0, monto: 0 });
+  $("panel-obras").innerHTML = filas.length ? `
+    <h2>Comunas con más obras</h2>
+    <p class="nota">Elige una comuna en el mapa o en la lista para ver sus obras.</p>
+    <div class="resumen-obras"><div>${total.n.toLocaleString("es-CL")}<small>obras</small></div><div>${millones(total.monto)}<small>en total</small></div></div>
+    <table class="comunas-top">
+      <thead><tr><th scope="col">Comuna</th><th scope="col">Obras</th><th scope="col">Monto</th></tr></thead>
+      <tbody>${filas.map(([cod, c]) => `<tr><td><button type="button" data-comuna="${cod}">${esc(nombres[cod])}</button></td><td>${c.n}</td><td>${c.monto ? millones(c.monto) : "–"}</td></tr>`).join("")}</tbody>
+    </table>` : '<div class="vacio">No hay obras con estos filtros.</div>';
+  $("panel-obras").querySelectorAll("[data-comuna]").forEach((b) => b.addEventListener("click", () => {
+    const cod = Number(b.dataset.comuna);
+    elegir(cod);
+    capa.eachLayer((l) => { if (l.feature.properties.cod === cod) mapa.fitBounds(l.getBounds(), { maxZoom: 10, padding: [20, 20] }); });
+  }));
+}
+
+function panelComuna(cod) {
+  const c = porComuna[cod];
+  const lista = [...c.obras].sort((a, b) => (b.m ?? -1) - (a.m ?? -1));
+  $("panel-obras").innerHTML = `
+    <button type="button" class="secundario volver" id="volver">← Todas las comunas</button>
+    <h2>${esc(nombres[cod])}</h2>
+    <div class="resumen-obras"><div>${c.n}<small>obra${c.n > 1 ? "s" : ""}</small></div><div>${c.monto ? millones(c.monto) : "–"}<small>en total</small></div></div>
+    <ul class="lista-obras">${lista.map((o) => `
+      <li><span class="etiqueta ${o.s}">${o.s === "a" ? "Adjudicada" : "Abierta"}</span><a href="${URL_FICHA + encodeURIComponent(o.c)}" target="_blank" rel="noopener">${esc(capital(o.n))}</a>
+        <div class="datos">
+          ${o.m ? `<span><b>${millones(o.m)}</b></span>` : ""}
+          ${o.d ? `<span>Plazo: <b>${duracion(o.d)}</b></span>` : ""}
+          <span>${o.s === "a" ? "Adjudicada el " : "Cierra el "}${fechaCorta(o.f)}</span>
+          ${o.e ? `<span>Ganó: <b>${esc(o.e)}</b></span>` : ""}
+          <span>${esc(o.o)}${o.u === "nombre" ? " (ubicada por el nombre de la obra)" : ""}</span>
+        </div></li>`).join("")}</ul>`;
+  $("volver").addEventListener("click", () => elegir(null));
+}
+
+if (location.hash === "#mapa") abrir("mapa");
 cargar().catch(() => {
   $("error").textContent = "No se pudo cargar la información del modelo. Recarga la página.";
   $("error").hidden = false;

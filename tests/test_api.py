@@ -95,10 +95,16 @@ def test_carpeta_del_space_tiene_lo_necesario(tmp_path):
         _pytest.skip("requiere el modelo real")
     c = preparar(tmp_path / "space", raiz)
     archivos = {p.name for p in c.iterdir()}
-    assert {"README.md", "index.html", "modelo.js", "modelo.json"} <= archivos <= {"README.md", "index.html", "modelo.js", "modelo.json", "oportunidades.json"}
+    assert {"README.md", "index.html", "modelo.js", "modelo.json", "comunas.geojson"} <= archivos <= {
+        "README.md", "index.html", "modelo.js", "modelo.json", "comunas.geojson", "oportunidades.json", "obras.json"}
     readme = (c / "README.md").read_text()
     assert "sdk: static" in readme and "app_file: index.html" in readme
     assert "Dirección ChileCompra" in (c / "index.html").read_text()
+
+
+def test_api_sirve_el_mapa_de_obras(cliente):
+    geo = cliente.get("/comunas.geojson").json()
+    assert len(geo["features"]) == 346 and {"cod", "comuna"} <= set(geo["features"][0]["properties"])
 
 
 def test_api_sirve_el_modelo_para_el_navegador(cliente):

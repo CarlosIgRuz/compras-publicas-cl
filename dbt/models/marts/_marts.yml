@@ -32,6 +32,21 @@ models:
       - name: rut_proveedor
         data_tests: [not_null]
 
+  - name: fct_obras
+    description: "Licitaciones de obras (categoría 7213 o marcadas como obra) adjudicadas o recién publicadas, con su comuna. Insumo del mapa de obras. Fuente: Dirección ChileCompra."
+    columns:
+      - name: codigo
+        data_tests: [unique, not_null]
+      - name: situacion
+        data_tests:
+          - accepted_values:
+              arguments: { values: [adjudicada, publicada] }
+      - name: monto_clp
+        data_tests:
+          - non_negative
+      - name: cod_comuna
+        description: "Código de la comuna del comprador (BCN); NULL si la API no informa la comuna."
+
   - name: dim_organismos
     description: "Una fila por organismo comprador. Fuente: Dirección ChileCompra."
     columns:

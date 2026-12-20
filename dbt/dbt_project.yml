@@ -5,6 +5,7 @@ profile: compras
 
 model-paths: ["models"]
 macro-paths: ["macros"]
+seed-paths: ["seeds"]
 target-path: target
 test-paths: ["tests"]
 
@@ -28,6 +29,11 @@ models:
       +materialized: table
     ml:
       +materialized: table
+
+seeds:
+  compras:
+    comunas:
+      +column_types: { clave: varchar, cod_comuna: integer, comuna: varchar, region: varchar }
 
 flags:
   send_anonymous_usage_stats: false

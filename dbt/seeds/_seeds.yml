@@ -1,0 +1,10 @@
+version: 2
+
+seeds:
+  - name: comunas
+    description: "Nombres de comuna (oficiales de la BCN y variantes que usa Mercado Público) con su código. Lo genera compras.geo.comunas. Fuente: Biblioteca del Congreso Nacional."
+    columns:
+      - name: clave
+        data_tests: [unique, not_null]
+      - name: cod_comuna
+        data_tests: [not_null]

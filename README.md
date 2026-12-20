@@ -39,6 +39,8 @@ Temporal split by publication date (train Apr 1 → Jun 1, validation → Jun 11
 ## Prediction API and demo
 **[Try the live demo on Hugging Face →](https://huggingface.co/spaces/CarlosIgRuz/licitaciones-desiertas)** Fill in a tender and see the risk, its level and the main drivers. The demo is a static page: the LightGBM model is exported to JSON and evaluated in the browser by a small JavaScript scorer, with a parity test against the Python model (difference < 1e-4 over 800 cases), so nothing a visitor types leaves their browser. Next to the form, a **daily-updated opportunity board** ranks the product categories and currently open tenders with the highest predicted risk of ending void — where suppliers face the least competition.
 
+A second tab, **Construction map**, shows by comuna where public works were awarded in the last 120 days and which construction tenders are still open, with amount, contract length and the winning contractor. It is aimed at businesses that serve work crews (worker lodging, equipment rental): large, long works bring crews for months, and the winner is the contact. Works are tenders in UNSPSC family 7213 (buildings and civil works) or flagged as works by the API. Location is the comuna named in the tender title when there is exactly one (except for municipalities, which build in their own comuna), otherwise the buyer's comuna — central agencies such as the Ministry of Public Works buy from Santiago for works all over Chile. Boundaries: Biblioteca del Congreso Nacional, simplified to 485 KB.
+
 FastAPI service that scores a tender at publication time and explains the top three drivers (LightGBM SHAP contributions). The buyer's history is looked up from artifacts exported at training time, and a test guarantees the API builds features exactly like the training pipeline (no training/serving skew). The Docker image is built and smoke-tested on every change by [a GitHub Actions workflow](.github/workflows/docker.yml).
 
 ```bash
@@ -105,7 +107,7 @@ uvicorn compras.api.app:app --app-dir src            # prediction API at http://
 - `AGENTS.md` — rules that guide the AI agents in this repo
 
 ## Data source
-Data from the Mercado Público API. **Fuente: Dirección ChileCompra** (Source: Chile's Public Procurement Directorate).
+Data from the Mercado Público API. **Fuente: Dirección ChileCompra** (Source: Chile's Public Procurement Directorate). Comuna boundaries: Biblioteca del Congreso Nacional de Chile (via [fcortes/Chile-GeoJSON](https://github.com/fcortes/Chile-GeoJSON)).
 Use is governed by the [API terms of use](https://api.mercadopublico.cl): at most 10,000 requests per day per ticket; bulk downloads are scheduled between 22:00 and 07:00.
 
 ---
@@ -116,7 +118,7 @@ Ecosistema de datos de punta a punta sobre las compras públicas de Chile, const
 - **Pregunta:** ¿quedará desierta esta licitación?, predicha al momento de publicarla. Cerca de 1 de cada 5 licitaciones con resultado queda desierta.
 - **Pipeline:** ingesta nocturna en GitHub Actions que respeta las condiciones de uso de la API, warehouse en DuckDB con dbt y un modelo con split temporal y variables sin fuga de información.
 - **Monitoreo:** cada día se puntúan las licitaciones recién publicadas y un reporte revisa si cambiaron los datos, si cambió lo que predice el modelo y si sigue acertando al conocerse los resultados, con reglas explícitas para reentrenar.
-- **Demo:** [huggingface.co/spaces/CarlosIgRuz/licitaciones-desiertas](https://huggingface.co/spaces/CarlosIgRuz/licitaciones-desiertas), con el modelo corriendo en el navegador.
+- **Demo:** [huggingface.co/spaces/CarlosIgRuz/licitaciones-desiertas](https://huggingface.co/spaces/CarlosIgRuz/licitaciones-desiertas), con el modelo corriendo en el navegador y un **mapa de obras** por comuna (adjudicadas en los últimos 120 días y abiertas, con monto, plazo y empresa ganadora), pensado para negocios de alojamiento de trabajadores o arriendo de equipos.
 - **API:** servicio FastAPI en Docker que entrega la probabilidad, el nivel de riesgo y los tres factores que más pesaron.
 - **Resultados:** LightGBM y la regresión logística superan a las dos referencias simples (PR-AUC 0,32 frente a 0,26 y 0,21). Entre el 10% de licitaciones de mayor riesgo, el 40% queda desierta: casi el doble de la tasa base.
 - La bitácora ([`docs/ROADMAP.md`](docs/ROADMAP.md)) y las decisiones están en español.

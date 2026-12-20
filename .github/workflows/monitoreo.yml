@@ -35,11 +35,14 @@ jobs:
       - name: Ranking de oportunidades (lo lee la demo)
         env: { PYTHONPATH: src }
         run: python -m compras.monitor.oportunidades
+      - name: Mapa de obras (lo lee la demo)
+        env: { PYTHONPATH: src }
+        run: python -m compras.monitor.obras
       - name: Guardar predicciones y reporte
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/predicciones reports/monitoreo.md reports/monitoreo.json reports/oportunidades.json 2>/dev/null || true
+          git add data/predicciones reports/monitoreo.md reports/monitoreo.json reports/oportunidades.json reports/obras.json 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -m "data: monitoreo $(date -u +%F) [Fuente: Dirección ChileCompra]"
           git pull --rebase
