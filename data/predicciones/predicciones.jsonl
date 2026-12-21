@@ -24094,3 +24094,9 @@
 {"codigo": "4083-23-LE26", "fecha_publicacion": "2026-12-18 21:44:33.767000", "probabilidad": 0.1862, "nivel": "bajo", "modelo": "2026-10-24", "puntuado": "2026-12-20T14:56:31-03:00"}
 {"codigo": "1134432-87-LE26", "fecha_publicacion": "2026-12-18 22:36:12.560000", "probabilidad": 0.1635, "nivel": "bajo", "modelo": "2026-10-24", "puntuado": "2026-12-20T14:56:31-03:00"}
 {"codigo": "2401-132-LE26", "fecha_publicacion": "2026-12-18 23:56:12.157000", "probabilidad": 0.2526, "nivel": "medio", "modelo": "2026-10-24", "puntuado": "2026-12-20T14:56:31-03:00"}
+{"codigo": "2564-48-LE26", "fecha_publicacion": "2026-12-19 12:04:18.577000", "probabilidad": 0.2624, "nivel": "medio", "modelo": "2026-10-24", "puntuado": "2026-12-21T18:50:39-03:00"}
+{"codigo": "2564-49-LE26", "fecha_publicacion": "2026-12-19 12:04:25.833000", "probabilidad": 0.3013, "nivel": "medio", "modelo": "2026-10-24", "puntuado": "2026-12-21T18:50:39-03:00"}
+{"codigo": "2564-50-LE26", "fecha_publicacion": "2026-12-19 12:04:31.707000", "probabilidad": 0.2957, "nivel": "medio", "modelo": "2026-10-24", "puntuado": "2026-12-21T18:50:39-03:00"}
+{"codigo": "2564-51-LE26", "fecha_publicacion": "2026-12-19 12:04:37.457000", "probabilidad": 0.2957, "nivel": "medio", "modelo": "2026-10-24", "puntuado": "2026-12-21T18:50:39-03:00"}
+{"codigo": "739231-28-CO26", "fecha_publicacion": "2026-12-19 14:32:02.787000", "probabilidad": 0.4336, "nivel": "alto", "modelo": "2026-10-24", "puntuado": "2026-12-21T18:50:39-03:00"}
+{"codigo": "557970-3-O126", "fecha_publicacion": "2026-12-19 15:33:26.963000", "probabilidad": 0.1372, "nivel": "bajo", "modelo": "2026-10-24", "puntuado": "2026-12-21T18:50:39-03:00"}

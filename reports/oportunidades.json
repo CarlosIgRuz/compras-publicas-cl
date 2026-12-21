@@ -1,8 +1,8 @@
 {
- "generado": "2026-12-20T14:56-03:00",
+ "generado": "2026-12-21T18:50-03:00",
  "ventana": {
   "dias": 28,
-  "hasta": "2026-12-18"
+  "hasta": "2026-12-19"
  },
  "rubros": [
   {
@@ -10,7 +10,7 @@
    "publicadas": 71,
    "probabilidad_media": 0.337,
    "pct_alto": 0.507,
-   "tasa_desierta_historica": 0.3174,
+   "tasa_desierta_historica": 0.3143,
    "oferentes_mediana": 2.0
   },
   {
@@ -18,7 +18,7 @@
    "publicadas": 78,
    "probabilidad_media": 0.335,
    "pct_alto": 0.5,
-   "tasa_desierta_historica": 0.3226,
+   "tasa_desierta_historica": 0.3232,
    "oferentes_mediana": 2.0
   },
   {
@@ -26,7 +26,7 @@
    "publicadas": 35,
    "probabilidad_media": 0.3028,
    "pct_alto": 0.4,
-   "tasa_desierta_historica": 0.3333,
+   "tasa_desierta_historica": 0.3297,
    "oferentes_mediana": 2.0
   },
   {
@@ -34,15 +34,15 @@
    "publicadas": 35,
    "probabilidad_media": 0.2824,
    "pct_alto": 0.2286,
-   "tasa_desierta_historica": 0.2925,
+   "tasa_desierta_historica": 0.2941,
    "oferentes_mediana": 3.0
   },
   {
    "rubro": "Servicios de transporte, almacenaje y correo",
-   "publicadas": 292,
-   "probabilidad_media": 0.2781,
-   "pct_alto": 0.2021,
-   "tasa_desierta_historica": 0.2799,
+   "publicadas": 291,
+   "probabilidad_media": 0.2779,
+   "pct_alto": 0.2027,
+   "tasa_desierta_historica": 0.2796,
    "oferentes_mediana": 2.0
   },
   {
@@ -50,7 +50,7 @@
    "publicadas": 52,
    "probabilidad_media": 0.2744,
    "pct_alto": 0.3846,
-   "tasa_desierta_historica": 0.2229,
+   "tasa_desierta_historica": 0.2256,
    "oferentes_mediana": 4.0
   },
   {
@@ -58,7 +58,7 @@
    "publicadas": 155,
    "probabilidad_media": 0.27,
    "pct_alto": 0.2387,
-   "tasa_desierta_historica": 0.267,
+   "tasa_desierta_historica": 0.2678,
    "oferentes_mediana": 3.0
   },
   {
@@ -66,7 +66,7 @@
    "publicadas": 157,
    "probabilidad_media": 0.2668,
    "pct_alto": 0.1274,
-   "tasa_desierta_historica": 0.2699,
+   "tasa_desierta_historica": 0.2697,
    "oferentes_mediana": 3.0
   },
   {
@@ -74,7 +74,7 @@
    "publicadas": 101,
    "probabilidad_media": 0.2588,
    "pct_alto": 0.1881,
-   "tasa_desierta_historica": 0.2197,
+   "tasa_desierta_historica": 0.2194,
    "oferentes_mediana": 2.0
   },
   {
@@ -82,21 +82,11 @@
    "publicadas": 65,
    "probabilidad_media": 0.2583,
    "pct_alto": 0.2,
-   "tasa_desierta_historica": 0.2544,
+   "tasa_desierta_historica": 0.2548,
    "oferentes_mediana": 4.0
   }
  ],
  "abiertas": [
-  {
-   "codigo": "623-14-CO26",
-   "nombre": "Servicio de telefonía móvil",
-   "organismo": "SUBSECRETARIA DEL INTERIOR",
-   "rubro": "Servicios básicos y de información pública",
-   "probabilidad": 0.5965,
-   "nivel": "alto",
-   "cierre": "2026-12-21 17:00",
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=623-14-CO26"
-  },
   {
    "codigo": "4037-99-E226",
    "nombre": "CONTRATACION SERVICIO PROFESIONALES PARA DISEÑO DE PROYECTO ELECTRICO Y TRAMITACION DE EMPALME POZO PROFUNDO SECTOR LAS CUYAS.",
@@ -136,16 +126,6 @@
    "nivel": "alto",
    "cierre": "2026-12-24 11:12",
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1111432-101-CO26"
-  },
-  {
-   "codigo": "3838-110-CO26",
-   "nombre": "MEJORAMIENTO PARQUE COLCHAGUA COMUNA DE SANTA CRUZ",
-   "organismo": "I MUNICIPALIDAD DE SANTA CRUZ",
-   "rubro": "Servicios profesionales, administrativos y consultorías de gestión empresarial",
-   "probabilidad": 0.5478,
-   "nivel": "alto",
-   "cierre": "2026-12-21 16:00",
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3838-110-CO26"
   },
   {
    "codigo": "5178-22-B226",
@@ -206,6 +186,26 @@
    "nivel": "alto",
    "cierre": "2026-12-22 15:00",
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3864-52-I226"
+  },
+  {
+   "codigo": "2658-383-L126",
+   "nombre": "Repuestos Motoniveladora John Deere y Caterpillar",
+   "organismo": "I MUNICIPALIDAD DE ANCUD",
+   "rubro": "Vehículos y equipamiento en general",
+   "probabilidad": 0.5235,
+   "nivel": "alto",
+   "cierre": "2026-12-22 18:14",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2658-383-L126"
+  },
+  {
+   "codigo": "2775-149-CO26",
+   "nombre": "CONTRATACIÓN SERVICIO DE IMPLEMENTACIÓN DE UN SISTEMA DE TELEPROTECCIÓN QUE CONSIDERA LA PROVISIÓN E INSTALACIÓN DE POSTACIÓN CÁMARAS DE TELEVIGILANCIA Y SISTEMA DE INTEGRACIÓN DE DATOS SEGÚN PROYECTO IPSI-0003",
+   "organismo": "I MUNICIPALIDAD DE RENGO",
+   "rubro": "Equipos y suministros de defensa, orden público, protección y seguridad",
+   "probabilidad": 0.5228,
+   "nivel": "alto",
+   "cierre": "2026-12-28 15:01",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2775-149-CO26"
   }
  ],
  "fuente": "Dirección ChileCompra"
