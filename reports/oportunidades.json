@@ -1,23 +1,23 @@
 {
- "generado": "2026-12-25T16:28-03:00",
+ "generado": "2026-12-26T15:21-03:00",
  "ventana": {
   "dias": 28,
-  "hasta": "2026-12-23"
+  "hasta": "2026-12-24"
  },
  "rubros": [
   {
    "rubro": "Servicios básicos y de información pública",
-   "publicadas": 74,
-   "probabilidad_media": 0.3387,
-   "pct_alto": 0.5135,
+   "publicadas": 73,
+   "probabilidad_media": 0.3408,
+   "pct_alto": 0.5205,
    "tasa_desierta_historica": 0.3141,
    "oferentes_mediana": 2.0
   },
   {
    "rubro": "Servicios de cuidado personal y domésticos",
-   "publicadas": 77,
-   "probabilidad_media": 0.3303,
-   "pct_alto": 0.4805,
+   "publicadas": 73,
+   "probabilidad_media": 0.3302,
+   "pct_alto": 0.4658,
    "tasa_desierta_historica": 0.3229,
    "oferentes_mediana": 2.0
   },
@@ -31,57 +31,57 @@
   },
   {
    "rubro": "Maquinaria para minería y perforación",
-   "publicadas": 30,
-   "probabilidad_media": 0.2802,
-   "pct_alto": 0.2,
+   "publicadas": 32,
+   "probabilidad_media": 0.2822,
+   "pct_alto": 0.2188,
    "tasa_desierta_historica": 0.2907,
    "oferentes_mediana": 3.0
   },
   {
    "rubro": "Servicios de transporte, almacenaje y correo",
-   "publicadas": 294,
-   "probabilidad_media": 0.2769,
-   "pct_alto": 0.1973,
+   "publicadas": 280,
+   "probabilidad_media": 0.2784,
+   "pct_alto": 0.2071,
    "tasa_desierta_historica": 0.2799,
    "oferentes_mediana": 2.0
   },
   {
    "rubro": "Vehículos y equipamiento en general",
-   "publicadas": 151,
-   "probabilidad_media": 0.2738,
-   "pct_alto": 0.1523,
+   "publicadas": 141,
+   "probabilidad_media": 0.2757,
+   "pct_alto": 0.1702,
    "tasa_desierta_historica": 0.2697,
    "oferentes_mediana": 3.0
   },
   {
    "rubro": "Equipos y suministros de defensa, orden público, protección y seguridad",
-   "publicadas": 133,
-   "probabilidad_media": 0.2735,
-   "pct_alto": 0.2406,
+   "publicadas": 127,
+   "probabilidad_media": 0.2739,
+   "pct_alto": 0.2441,
    "tasa_desierta_historica": 0.2675,
    "oferentes_mediana": 3.0
   },
   {
    "rubro": "Equipamiento para manejo y estiba de materiales",
    "publicadas": 39,
-   "probabilidad_media": 0.2712,
-   "pct_alto": 0.4103,
+   "probabilidad_media": 0.2683,
+   "pct_alto": 0.359,
    "tasa_desierta_historica": 0.2245,
    "oferentes_mediana": 4.0
   },
   {
    "rubro": "Servicios de Viajes, alimentación, alojamiento y entretenimiento",
-   "publicadas": 97,
-   "probabilidad_media": 0.2603,
-   "pct_alto": 0.2062,
+   "publicadas": 96,
+   "probabilidad_media": 0.2638,
+   "pct_alto": 0.2188,
    "tasa_desierta_historica": 0.2206,
    "oferentes_mediana": 2.0
   },
   {
    "rubro": "Maquinaria para generación y distribución de energía",
-   "publicadas": 63,
-   "probabilidad_media": 0.2558,
-   "pct_alto": 0.1905,
+   "publicadas": 58,
+   "probabilidad_media": 0.2598,
+   "pct_alto": 0.2069,
    "tasa_desierta_historica": 0.2533,
    "oferentes_mediana": 4.0
   }
