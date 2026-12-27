@@ -1,16 +1,16 @@
 {
- "generado": "2026-12-26T15:21-03:00",
+ "generado": "2026-12-27T15:36-03:00",
  "ventana": {
   "dias": 28,
-  "hasta": "2026-12-24"
+  "hasta": "2026-12-25"
  },
  "rubros": [
   {
    "rubro": "Servicios básicos y de información pública",
-   "publicadas": 73,
-   "probabilidad_media": 0.3408,
-   "pct_alto": 0.5205,
-   "tasa_desierta_historica": 0.3141,
+   "publicadas": 71,
+   "probabilidad_media": 0.3403,
+   "pct_alto": 0.507,
+   "tasa_desierta_historica": 0.3079,
    "oferentes_mediana": 2.0
   },
   {
@@ -18,72 +18,72 @@
    "publicadas": 73,
    "probabilidad_media": 0.3302,
    "pct_alto": 0.4658,
-   "tasa_desierta_historica": 0.3229,
+   "tasa_desierta_historica": 0.3214,
    "oferentes_mediana": 2.0
   },
   {
    "rubro": "Combustibles, lubricantes y anticorrosivos",
-   "publicadas": 36,
-   "probabilidad_media": 0.3021,
-   "pct_alto": 0.3611,
-   "tasa_desierta_historica": 0.3297,
+   "publicadas": 35,
+   "probabilidad_media": 0.3027,
+   "pct_alto": 0.3714,
+   "tasa_desierta_historica": 0.3288,
    "oferentes_mediana": 2.0
   },
   {
-   "rubro": "Maquinaria para minería y perforación",
-   "publicadas": 32,
-   "probabilidad_media": 0.2822,
-   "pct_alto": 0.2188,
-   "tasa_desierta_historica": 0.2907,
-   "oferentes_mediana": 3.0
-  },
-  {
    "rubro": "Servicios de transporte, almacenaje y correo",
-   "publicadas": 280,
+   "publicadas": 270,
    "probabilidad_media": 0.2784,
-   "pct_alto": 0.2071,
-   "tasa_desierta_historica": 0.2799,
+   "pct_alto": 0.2037,
+   "tasa_desierta_historica": 0.2791,
    "oferentes_mediana": 2.0
   },
   {
    "rubro": "Vehículos y equipamiento en general",
-   "publicadas": 141,
-   "probabilidad_media": 0.2757,
-   "pct_alto": 0.1702,
-   "tasa_desierta_historica": 0.2697,
+   "publicadas": 135,
+   "probabilidad_media": 0.2775,
+   "pct_alto": 0.1778,
+   "tasa_desierta_historica": 0.2696,
    "oferentes_mediana": 3.0
   },
   {
    "rubro": "Equipos y suministros de defensa, orden público, protección y seguridad",
-   "publicadas": 127,
-   "probabilidad_media": 0.2739,
-   "pct_alto": 0.2441,
-   "tasa_desierta_historica": 0.2675,
+   "publicadas": 121,
+   "probabilidad_media": 0.2757,
+   "pct_alto": 0.2562,
+   "tasa_desierta_historica": 0.2672,
    "oferentes_mediana": 3.0
   },
   {
    "rubro": "Equipamiento para manejo y estiba de materiales",
-   "publicadas": 39,
-   "probabilidad_media": 0.2683,
-   "pct_alto": 0.359,
-   "tasa_desierta_historica": 0.2245,
+   "publicadas": 35,
+   "probabilidad_media": 0.2697,
+   "pct_alto": 0.3714,
+   "tasa_desierta_historica": 0.2237,
    "oferentes_mediana": 4.0
   },
   {
    "rubro": "Servicios de Viajes, alimentación, alojamiento y entretenimiento",
-   "publicadas": 96,
-   "probabilidad_media": 0.2638,
-   "pct_alto": 0.2188,
-   "tasa_desierta_historica": 0.2206,
+   "publicadas": 94,
+   "probabilidad_media": 0.2632,
+   "pct_alto": 0.2128,
+   "tasa_desierta_historica": 0.2199,
    "oferentes_mediana": 2.0
   },
   {
    "rubro": "Maquinaria para generación y distribución de energía",
-   "publicadas": 58,
-   "probabilidad_media": 0.2598,
-   "pct_alto": 0.2069,
+   "publicadas": 57,
+   "probabilidad_media": 0.2589,
+   "pct_alto": 0.2105,
    "tasa_desierta_historica": 0.2533,
    "oferentes_mediana": 4.0
+  },
+  {
+   "rubro": "Alimentos, bebidas y tabaco",
+   "publicadas": 73,
+   "probabilidad_media": 0.2542,
+   "pct_alto": 0.2192,
+   "tasa_desierta_historica": 0.2397,
+   "oferentes_mediana": 3.0
   }
  ],
  "abiertas": [
