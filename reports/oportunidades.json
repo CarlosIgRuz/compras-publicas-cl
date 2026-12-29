@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T20:31-03:00",
+ "generado": "2026-12-29T17:58-03:00",
  "ventana": {
   "dias": 28,
   "hasta": "2026-12-26"
@@ -98,16 +98,6 @@
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2658-385-L126"
   },
   {
-   "codigo": "2974-115-L126",
-   "nombre": "SERVICIO DE ARRIENDO DE DISPENSADORES DE AGUA PURIFICADA PARA LAS UNIDADES PERTENECIENTES A LA DBS (772/2026)",
-   "organismo": "FUERZA AEREA DE CHILE COMANDO LOGISTICO",
-   "rubro": "Maquinarias, equipos y suministros para la industria de servicios",
-   "probabilidad": 0.5596,
-   "nivel": "alto",
-   "cierre": "2026-12-29 10:00",
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2974-115-L126"
-  },
-  {
    "codigo": "1415862-26-B226",
    "nombre": "SERVICIOS DE TELEFONÍA MÓVIL Y TRÁFICO DE INTERNET PARA EL ISL",
    "organismo": "INSTITUTO DE SEGURIDAD LABORAL",
@@ -136,16 +126,6 @@
    "nivel": "alto",
    "cierre": "2027-01-27 18:00",
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5684-17-B226"
-  },
-  {
-   "codigo": "5276-5-CO26",
-   "nombre": "SERVICIO ADQUISICIÓN INSTALACIÓN CERTIFICACIÓN Y MANTENCIÓN DE UN MONTACARGAS ELECTROMECÁNICO PARA LA CENTRAL DE ALIMENTACIÓN",
-   "organismo": "SERVICIO DE SALUD OCCIDENTE INSTITUTO TRAUMATOLOGICO DE SANTIAGO",
-   "rubro": "Equipamiento para manejo y estiba de materiales",
-   "probabilidad": 0.5318,
-   "nivel": "alto",
-   "cierre": "2026-12-29 15:30",
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5276-5-CO26"
   },
   {
    "codigo": "2483-333-CO26",
@@ -206,6 +186,26 @@
    "nivel": "alto",
    "cierre": "2026-12-30 18:50",
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2658-386-L126"
+  },
+  {
+   "codigo": "425-93-LE26",
+   "nombre": "Mantención del Sistema CCTV Palacio de Tribunales",
+   "organismo": "CORP ADMINISTRATIVA DEL PODER JUDICIAL",
+   "rubro": "Equipos y suministros de defensa, orden público, protección y seguridad",
+   "probabilidad": 0.4982,
+   "nivel": "alto",
+   "cierre": "2027-01-08 17:00",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=425-93-LE26"
+  },
+  {
+   "codigo": "643553-45-B226",
+   "nombre": "ARRIENDO DE BODEGAS",
+   "organismo": "CORP MUNICIPAL DE DESARROLLO SOCIAL DE SN JOAQUIN",
+   "rubro": "Servicios de transporte, almacenaje y correo",
+   "probabilidad": 0.4969,
+   "nivel": "alto",
+   "cierre": "2026-12-30 15:00",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=643553-45-B226"
   }
  ],
  "fuente": "Dirección ChileCompra"
