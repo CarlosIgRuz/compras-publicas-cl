@@ -1,46 +1,46 @@
 {
-  "generado": "2026-12-29T20:58:05",
+  "generado": "2026-12-30T20:26:26",
   "modelo": {
     "version": "2026-10-24",
-    "edad_dias": 66,
+    "edad_dias": 67,
     "tasa_base": 0.20494053064958828
   },
-  "referencia_n": 38802,
+  "referencia_n": 39168,
   "ventana": {
-    "n": 6362,
-    "desde": "2026-11-28",
-    "hasta": "2026-12-26"
+    "n": 6662,
+    "desde": "2026-12-01",
+    "hasta": "2026-12-28"
   },
   "drift": {
-    "n_items": 0.0135,
+    "n_items": 0.0141,
     "n_rubros": 0.0,
-    "log_monto": 0.0202,
-    "hora_publicacion": 0.0147,
-    "tipo": 0.0238,
-    "rubro_principal": 0.0398,
-    "region": 0.014,
-    "moneda": 0.0007,
-    "convocatoria": 0.0011,
-    "dia_semana_publicacion": 0.018,
-    "monto_desconocido": 0.0001
+    "log_monto": 0.023,
+    "hora_publicacion": 0.0134,
+    "tipo": 0.0287,
+    "rubro_principal": 0.039,
+    "region": 0.0142,
+    "moneda": 0.001,
+    "convocatoria": 0.0008,
+    "dia_semana_publicacion": 0.0114,
+    "monto_desconocido": 0.0002
   },
-  "prediccion_media": 0.2129923137378183,
+  "prediccion_media": 0.21334675773041128,
   "niveles": {
-    "bajo": 0.5095881798176674,
-    "medio": 0.3844702923608928,
-    "alto": 0.1059415278214398
+    "bajo": 0.5054037826478535,
+    "medio": 0.3901230861603122,
+    "alto": 0.10447313119183428
   },
   "desempeno": {
-    "predicciones": 25281,
-    "resueltas": 13548,
+    "predicciones": 25590,
+    "resueltas": 13550,
     "definitivas": {
       "n": 0
     },
     "provisionales": {
-      "n": 13548,
-      "tasa_observada": 0.2225,
+      "n": 13550,
+      "tasa_observada": 0.2224,
       "probabilidad_media": 0.2188,
-      "roc_auc": 0.6332,
+      "roc_auc": 0.6333,
       "pr_auc": 0.338
     }
   },
