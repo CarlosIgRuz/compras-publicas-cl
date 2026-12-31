@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T17:26-03:00",
+ "generado": "2026-12-31T17:41-03:00",
  "ventana": {
   "dias": 28,
   "hasta": "2026-12-28"
@@ -88,16 +88,6 @@
  ],
  "abiertas": [
   {
-   "codigo": "2658-385-L126",
-   "nombre": "REPUESTOS VARIOS",
-   "organismo": "I MUNICIPALIDAD DE ANCUD",
-   "rubro": "Vehículos y equipamiento en general",
-   "probabilidad": 0.5678,
-   "nivel": "alto",
-   "cierre": "2026-12-30 18:40",
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2658-385-L126"
-  },
-  {
    "codigo": "1415862-26-B226",
    "nombre": "SERVICIOS DE TELEFONÍA MÓVIL Y TRÁFICO DE INTERNET PARA EL ISL",
    "organismo": "INSTITUTO DE SEGURIDAD LABORAL",
@@ -158,16 +148,6 @@
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2483-333-CO26"
   },
   {
-   "codigo": "2658-386-L126",
-   "nombre": "REPUESTOS CAMION MERCEDES BENZ",
-   "organismo": "I MUNICIPALIDAD DE ANCUD",
-   "rubro": "Vehículos y equipamiento en general",
-   "probabilidad": 0.5042,
-   "nivel": "alto",
-   "cierre": "2026-12-30 18:50",
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2658-386-L126"
-  },
-  {
    "codigo": "425-93-LE26",
    "nombre": "Mantención del Sistema CCTV Palacio de Tribunales",
    "organismo": "CORP ADMINISTRATIVA DEL PODER JUDICIAL",
@@ -188,16 +168,6 @@
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1111432-108-CO26"
   },
   {
-   "codigo": "2788-82-CO26",
-   "nombre": "SUMINISTRO TRANSPORTE COLOCACIÓN Y COMPACTACIÓN DE 500 M² CON UN ESPESOR DE 5 CM TERMINADO DE MEZCLA ASFÁLTICA EN CALIENTE”",
-   "organismo": "I MUNICIPALIDAD DE PAINE",
-   "rubro": "Artículos para estructuras, obras y construcciones",
-   "probabilidad": 0.4926,
-   "nivel": "alto",
-   "cierre": "2026-12-31 11:30",
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2788-82-CO26"
-  },
-  {
    "codigo": "514862-178-CO26",
    "nombre": "CONSERVACIÓN CESFAM LAS TORRES PEÑALOLÉN 10033036",
    "organismo": "CORPORACION MUNICIPAL DE PENALOLEN PARA EL DESARROLO SOCIAL CORMUP",
@@ -206,6 +176,36 @@
    "nivel": "alto",
    "cierre": "2027-01-14 15:01",
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=514862-178-CO26"
+  },
+  {
+   "codigo": "2591-231-I226",
+   "nombre": "REPOSICION OFICINA SRCEI POZO ALMONTE",
+   "organismo": "ILUSTRE MUNICIPALIDAD DE POZO ALMONTE",
+   "rubro": "Servicios de construcción y mantenimiento",
+   "probabilidad": 0.4827,
+   "nivel": "alto",
+   "cierre": "2027-01-20 15:00",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2591-231-I226"
+  },
+  {
+   "codigo": "3838-109-I226",
+   "nombre": "CONCESIÓN DE SERVICIOS DE RECOLECCIÓN DE RESIDUOS DOMICILIARIOS LIMPIEZA Y ASEO DE CALLES TRANSPORTE Y DISPOSICIÓN FINAL",
+   "organismo": "I MUNICIPALIDAD DE SANTA CRUZ",
+   "rubro": "Servicios de limpieza industrial",
+   "probabilidad": 0.4763,
+   "nivel": "alto",
+   "cierre": "2027-01-04 16:00",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3838-109-I226"
+  },
+  {
+   "codigo": "4037-103-CO26",
+   "nombre": "SERVICIO DE REGULARIZACION Y HABILITACION SALA APICOLA COMUNA DE FRESIA.",
+   "organismo": "I MUNICIPALIDAD DE FRESIA",
+   "rubro": "Servicios de construcción y mantenimiento",
+   "probabilidad": 0.476,
+   "nivel": "alto",
+   "cierre": "2027-01-08 09:01",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4037-103-CO26"
   }
  ],
  "fuente": "Dirección ChileCompra"
